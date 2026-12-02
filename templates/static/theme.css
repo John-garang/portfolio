@@ -1692,3 +1692,73 @@ body .service-detail .service-image img, body .service-card-page .service-image 
 /* winning poem */
 body .pub-badge.award { background: var(--blue) !important; border-color: var(--blue) !important; color: var(--ink) !important; font-weight: 800; }
 body .article-card.is-winner { box-shadow: 0 0 0 2px var(--blue), 0 18px 30px -22px rgba(0,0,0,.5) !important; }
+
+/* ===== v15 — Programs hero: a fixed map of Africa with beeping, numbered beacons ===== */
+.mp-hero { padding: 110px 0 60px !important; }
+.mp-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 3rem; align-items: center; }
+.mp-copy h1 { font-family: var(--display) !important; font-weight: 400 !important; text-transform: uppercase; color: var(--ink) !important; font-size: clamp(2.6rem, 4.8vw, 4.4rem) !important; line-height: .9 !important; margin: 0 0 1rem !important; }
+.mp-copy .map-sub { color: var(--ink-2) !important; font-size: 1.02rem !important; max-width: 38ch; margin: 0 0 1.2rem !important; }
+.mp-copy .pm-hint { margin: 0 0 1.2rem !important; color: var(--ink) !important; }
+.mp-legend { list-style: none; margin: 0 !important; padding: 0 !important; display: grid; gap: .45rem; }
+.mp-legend a { display: flex; align-items: center; gap: .75rem; padding: .55rem .75rem; background: #fff; border-radius: 7px; text-decoration: none; color: var(--ink); box-shadow: 0 8px 16px -14px rgba(0,0,0,.5); }
+.mp-legend b { display: block; font-family: var(--sans); font-weight: 800; font-size: .9rem; color: var(--ink); line-height: 1.2; }
+.mp-legend small { display: block; font-family: var(--sans); font-size: .76rem; color: var(--muted); }
+.mp-n, .mp-dot { display: inline-flex; align-items: center; justify-content: center; font-family: var(--sans); font-weight: 800; color: #fff; background: var(--blue); }
+.mp-n { flex: none; width: 26px; height: 26px; border-radius: 50%; font-size: .8rem; }
+.mp-map { position: relative; margin: 0; border-radius: 8px; overflow: hidden; box-shadow: 0 30px 50px -30px rgba(0,0,0,.6); }
+.mp-map img { display: block; width: 100%; height: auto; }
+.mp-spot { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; text-decoration: none; z-index: 2; }
+.mp-dot { position: absolute; left: -12px; top: -12px; width: 24px; height: 24px; border-radius: 50%; font-size: .72rem; box-shadow: 0 0 0 3px #fff, 0 4px 10px rgba(0,0,0,.35); }
+.mp-dot::before, .mp-dot::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; border: 2px solid var(--blue); animation: pmBeep 2.2s ease-out infinite; animation-delay: var(--d); pointer-events: none; }
+.mp-dot::after { animation-delay: calc(var(--d) + 1.1s); }
+.mp-spot.online .mp-dot { background: var(--ink); }
+.mp-spot.online .mp-dot::before, .mp-spot.online .mp-dot::after { border-color: var(--ink); }
+.mp-ghost .mp-dot { opacity: 0; }          /* YALI shares the Nairobi beacon */
+.mp-tag { position: absolute; top: calc(var(--dy) - 18px); display: flex; align-items: center; gap: .5rem; padding: .35rem .6rem .35rem .35rem; background: #fff; border-radius: 7px; white-space: nowrap; box-shadow: 0 10px 20px -12px rgba(0,0,0,.55); }
+.mp-tag.right { left: 22px; }
+.mp-tag.left { right: 22px; }
+.mp-logo { width: 28px; height: 28px; border-radius: 6px; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; background: #fff; border: 1px solid var(--line); flex: none; }
+.mp-logo img { width: 100%; height: 100%; object-fit: contain; padding: 2px; }
+.mp-logo em { font-style: normal; font-family: var(--display); font-size: .72rem; color: #fff; background: var(--ink); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.mp-txt b { display: block; font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: .86rem; line-height: 1; color: var(--ink); }
+.mp-txt small { display: block; font-family: var(--sans); font-size: .66rem; color: var(--muted); margin-top: .15rem; }
+.mp-home { position: absolute; left: var(--x); top: var(--y); transform: translate(-6px, -50%); display: inline-flex; align-items: center; gap: .35rem; font-family: var(--sans); font-weight: 800; font-size: .68rem; color: var(--ink); text-shadow: 0 0 4px #fff, 0 0 8px #fff; }
+.mp-home i { width: 10px; height: 10px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2px #fff; }
+@media (max-width: 1100px) { .mp-tag { display: none; } }
+@media (max-width: 860px) {
+    .mp-hero { padding: 90px 0 40px !important; }
+    .mp-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+    .mp-map { order: 2; }
+    .mp-copy { display: contents; }
+    .mp-legend { order: 3; }
+}
+@media (prefers-reduced-motion: reduce) { .mp-dot::before, .mp-dot::after { animation: none; } }
+
+/* ===== v15 — text in buttons, pills, tags and stickers: 6–8px corners, never pill-round ===== */
+body :is(.btn, button:not(.mp-n), .cta-btn, .hero-btn, .nav-link, .nav-cta, .anchor-nav-btn, .tab-btn, .filter-btn, .sticker, .pg-tag, .pg-meta li,
+  .credential-badge, .prog-tag, .ab-tag, .project-tag, .pub-badge, .article-category, .category-badge, .tag, .chip, .pill, .edu-alum, .exp-now,
+  .edu-date, .lens-pill, .lens-pill span, .read-more, .see-more, .btn-cv, .xs-s, .pm-tag, .deck-hint button, .newsletter-form button,
+  .contact-method, .badge, a[class*="btn"], span[class*="badge"], span[class*="tag"], a[class*="tag"]) { border-radius: 7px !important; }
+:is(.btn-cv, .project-link, .newsletter-form button, .submit-btn, .dep-status, .sk, .tbc, .xs-role, select, .lens-tags span, .shelf-cat, .filter-count, .shelf-filters span,
+  .btn, button:not(.mp-n), .cta-btn, .hero-btn, .anchor-nav-btn, .tab-btn, .filter-btn, .sticker, .pg-tag, .pg-meta li, .pub-badge, .article-category, .category-badge,
+  .edu-alum, .exp-now, .edu-date, .lens-pill, .read-more, a[class*="btn"], span[class*="badge"], span[class*="tag"], a[class*="tag"], .xs-s):not(#_) { border-radius: 7px !important; }
+/* map: labels appear on hover/focus (or when the matching legend item is hovered), beacons nudged apart in the East Africa cluster */
+.mp-dot { transform: translate(var(--nx, 0px), var(--ny, 0px)); }
+.mp-ghost .mp-dot { opacity: 1; }
+.mp-tag { opacity: 0; pointer-events: none; transition: opacity .2s ease; z-index: 3; }
+.mp-spot:hover .mp-tag, .mp-spot:focus-visible .mp-tag, .mp-spot.is-hot .mp-tag { opacity: 1; }
+.mp-spot:hover, .mp-spot.is-hot, .mp-spot:focus-visible { z-index: 5; }
+.mp-spot.is-hot .mp-dot, .mp-spot:hover .mp-dot { background: var(--ink); }
+.mp-tag.right { left: calc(22px + var(--nx, 0px)); } .mp-tag.left { right: calc(22px - var(--nx, 0px)); }
+.mp-tag { top: calc(var(--ny, 0px) - 18px); }
+.mp-spot[href="#cnn-academy"] .mp-tag, .mp-spot[href="#e4be-hackathon"] .mp-tag, .mp-spot[href="#nairobi-nexus-hackathon"] .mp-tag, .mp-spot[href="#yali"] .mp-tag { left: auto; right: calc(22px - var(--nx, 0px)); }
+@media (max-width: 1100px) { .mp-tag { display: flex; } }
+@media (max-width: 860px) { .mp-tag { display: none; } }
+@media (max-width: 860px) {
+    .mp-dot { width: 20px; height: 20px; left: -10px; top: -10px; font-size: .62rem; }
+    .mp-home { font-size: .56rem; }
+    .mp-legend { grid-template-columns: 1fr 1fr; }
+    .mp-legend a { padding: .45rem .55rem; gap: .5rem; }
+    .mp-legend b { font-size: .8rem; } .mp-legend small { font-size: .68rem; }
+    .mp-n { width: 22px; height: 22px; font-size: .7rem; }
+}
