@@ -1762,3 +1762,62 @@ body :is(.btn, button:not(.mp-n), .cta-btn, .hero-btn, .nav-link, .nav-cta, .anc
     .mp-legend b { font-size: .8rem; } .mp-legend small { font-size: .68rem; }
     .mp-n { width: 22px; height: 22px; font-size: .7rem; }
 }
+
+/* ===== v16 — Poems: the winning poem up front, the rest as pinned paper sheets ===== */
+.pw { background: #dcdcdc var(--static) 0 0 / 256px; padding: 80px 0 110px; }
+.pw-feature { position: relative; display: grid; grid-template-columns: 1fr; gap: 1rem; padding: 3rem 3.2rem 2.6rem; border-radius: 8px; background: #0e0e10 var(--static-dark) 0 0 / 256px; color: #fff; cursor: pointer; box-shadow: 0 40px 60px -36px rgba(0,0,0,.75); overflow: hidden; }
+.pw-feature::before { content: ''; position: absolute; right: -120px; bottom: -160px; width: 460px; height: 460px; border-radius: 50%; background: var(--blue); opacity: .16; }
+.pw-feature::after { content: '\201C'; position: absolute; right: 2.4rem; top: -1.6rem; font-family: var(--serif); font-size: 16rem; line-height: 1; color: rgba(255,255,255,.07); pointer-events: none; }
+.pw-kicker { margin: 0 !important; font-family: var(--sans) !important; font-weight: 800; font-size: .74rem !important; letter-spacing: .16em; text-transform: uppercase; color: var(--blue) !important; }
+.pw-kicker i { margin-right: .35rem; }
+.pw-ftitle { font-family: var(--display) !important; font-weight: 400 !important; text-transform: uppercase; color: #fff !important; font-size: clamp(3rem, 7vw, 6rem) !important; line-height: .88 !important; margin: 0 !important; }
+.pw-lines { margin: .6rem 0 .4rem !important; padding: 0 0 0 1.2rem !important; border: 0 !important; border-left: 3px solid var(--blue) !important; background: none !important; font-family: var(--serif) !important; font-style: italic; font-size: clamp(1.15rem, 1.8vw, 1.5rem) !important; line-height: 1.45 !important; color: rgba(255,255,255,.9) !important; max-width: 40ch; }
+.pw-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-top: .6rem; }
+.pw-read, .pw-ghost { display: inline-flex; align-items: center; gap: .5rem; padding: .8rem 1.2rem; border-radius: 7px; font-family: var(--sans); font-weight: 800; font-size: .9rem; text-decoration: none; }
+.pw-read { background: var(--blue); color: var(--ink); }
+.pw-ghost { border: 1.5px solid rgba(255,255,255,.4); color: #fff !important; }
+.pw-ghost i { font-size: .75rem; }
+.pw-date { position: absolute; left: 3.2rem; bottom: .9rem; margin: 0 !important; font-size: .72rem !important; color: rgba(255,255,255,.45) !important; }
+.pw-stamp { top: 2.2rem !important; right: 3rem !important; width: 140px; height: 140px; z-index: 1; }
+.pw-stamp b { font-size: 2rem; }
+.pw-head { margin: 5rem 0 2.4rem; }
+.pw-h { font-family: var(--display) !important; font-weight: 400 !important; text-transform: uppercase; font-size: clamp(2rem, 3.6vw, 3rem) !important; color: var(--ink) !important; margin: 0 !important; }
+.pw-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem 2.2rem; }
+.pw-sheet { position: relative; display: flex; flex-direction: column; gap: .8rem; padding: 2.2rem 1.7rem 1.4rem; background: #fdfcf8; border-radius: 4px; cursor: pointer; box-shadow: 0 24px 34px -24px rgba(0,0,0,.6), 0 0 0 1px rgba(14,14,16,.05); transform: rotate(-1.2deg); }
+.pw-sheet:nth-child(3n+2) { transform: rotate(1deg); margin-top: 1.4rem; }
+.pw-sheet:nth-child(3n) { transform: rotate(-.4deg); margin-top: .5rem; }
+.pw-sheet::before { content: ''; position: absolute; top: -12px; left: 50%; width: 96px; height: 24px; margin-left: -48px; background: rgba(22,178,220,.55); transform: rotate(-2.5deg); }
+.pw-sheet:nth-child(even)::before { background: rgba(14,14,16,.18); transform: rotate(3deg); }
+.pw-no { font-family: var(--display); font-size: 3rem; line-height: .8; color: transparent; -webkit-text-stroke: 1.5px var(--ink); }
+.pw-title { font-family: var(--display) !important; font-weight: 400 !important; text-transform: uppercase; font-size: 1.7rem !important; line-height: .98 !important; color: var(--blue) !important; margin: 0 !important; }
+.pw-exc { font-family: var(--serif) !important; font-style: italic; font-size: 1.08rem !important; line-height: 1.55 !important; color: var(--ink-2) !important; margin: 0 !important; flex: 1; }
+.pw-foot { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding-top: .9rem; border-top: 1px dashed #d8d6cc; }
+.pw-d { font-family: var(--sans); font-size: .76rem; color: var(--muted); margin-right: auto; }
+.pw-pub { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .55rem; border-radius: 7px; background: var(--ink); color: #fff !important; font-family: var(--sans); font-weight: 700; font-size: .68rem; text-decoration: none; }
+.pw-pub i { font-size: .62rem; color: var(--blue); }
+.pw-go { width: 32px; height: 32px; border-radius: 7px; background: var(--blue); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; }
+.pw-sheet:focus-visible, .pw-feature:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+@media (max-width: 960px) { .pw-grid { grid-template-columns: 1fr 1fr; } .pw-sheet:nth-child(n) { margin-top: 0; } }
+@media (max-width: 640px) {
+    .pw { padding: 50px 0 80px; }
+    .pw-feature { padding: 2.2rem 1.4rem 2.4rem; }
+    .pw-stamp { width: 96px; height: 96px; top: 1rem !important; right: 1rem !important; }
+    .pw-stamp b { font-size: 1.3rem; } .pw-stamp small { font-size: .5rem; }
+    .pw-kicker { padding-right: 90px; }
+    .pw-date { left: 1.4rem; }
+    .pw-grid { grid-template-columns: 1fr; gap: 2.4rem; }
+}
+/* single poem: a sheet of paper on grey noise */
+.single-poem-view .poem-container, .single-poem-view .poem-body, .single-poem-view section:not(.poem-hero) { background: #dcdcdc var(--static) 0 0 / 256px !important; }
+.single-poem-view .poem-content { position: relative; max-width: 640px !important; margin: 3rem auto !important; padding: 3.4rem 3rem !important; background: #fdfcf8; border-radius: 4px; box-shadow: 0 30px 50px -30px rgba(0,0,0,.6); font-family: var(--serif) !important; font-size: 1.24rem !important; line-height: 1.75 !important; color: var(--ink) !important; }
+.single-poem-view .poem-content::before { content: ''; position: absolute; top: -12px; left: 50%; width: 110px; height: 26px; margin-left: -55px; background: rgba(22,178,220,.55); transform: rotate(-2deg); }
+.single-poem-view .poem-stanza { margin-bottom: 1.6rem; }
+.single-poem-view .poem-footer { border-top: 1px dashed #d8d6cc !important; }
+.single-poem-view .poem-nav-link { border-radius: 7px !important; font-family: var(--sans) !important; font-weight: 800; }
+@media (max-width: 640px) { .single-poem-view .poem-content { padding: 2.4rem 1.4rem !important; font-size: 1.1rem !important; margin: 2rem 12px !important; } }
+.single-poem-view .article-page { background: #dcdcdc var(--static) 0 0 / 256px !important; padding: 10px 0 70px !important; }
+body .single-poem-view .poem-content, body .single-poem-view .poem-content p, body .single-poem-view .poem-stanza p { font-family: var(--serif) !important; font-size: 1.24rem !important; line-height: 1.75 !important; color: var(--ink) !important; }
+body .single-poem-view .poem-footer span { font-family: var(--sans) !important; }
+@media (max-width: 640px) { body .single-poem-view .poem-content, body .single-poem-view .poem-content p { font-size: 1.08rem !important; } }
+.single-poem-view { background: #dcdcdc var(--static) 0 0 / 256px !important; }
+.single-poem-view .article-page, .single-poem-view .article-page > .container { max-width: none !important; width: auto !important; background: transparent !important; box-shadow: none !important; }
