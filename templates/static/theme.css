@@ -1821,3 +1821,44 @@ body .single-poem-view .poem-footer span { font-family: var(--sans) !important; 
 @media (max-width: 640px) { body .single-poem-view .poem-content, body .single-poem-view .poem-content p { font-size: 1.08rem !important; } }
 .single-poem-view { background: #dcdcdc var(--static) 0 0 / 256px !important; }
 .single-poem-view .article-page, .single-poem-view .article-page > .container { max-width: none !important; width: auto !important; background: transparent !important; box-shadow: none !important; }
+
+/* ===== Responsive pass: phones, tablets, landscape, large screens ===== */
+h1, h2, h3, h4 { overflow-wrap: break-word; }
+.footer-bottom { color: rgba(255,255,255,.62) !important; }
+.footer-bottom-links a { color: rgba(255,255,255,.62) !important; display: inline-block; padding: .55rem .2rem; }
+
+/* My Shelf tabs: wrap instead of hiding tabs off-screen */
+@media (max-width: 768px) {
+  .portfolio-tabs { flex-wrap: wrap !important; justify-content: center !important; overflow: visible !important; padding: 0 !important; gap: .5rem !important; }
+  .portfolio-tabs .tab-btn { padding: .7rem 1.1rem !important; font-size: .9rem !important; }
+  /* blog card footer: date above link, no cramped two-column wrap */
+  .article-footer { flex-direction: column; align-items: flex-start !important; gap: .55rem; }
+  .article-footer .read-more { text-align: left; justify-content: flex-start !important; gap: .45rem; }
+  .bd-visual { margin-left: -15px !important; margin-right: -15px !important; }
+  /* 3 stat cards side by side when there is room */
+  .stats-row.stat-cards { grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)) !important; }
+}
+
+/* Phones */
+@media (max-width: 560px) {
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: .75rem !important; }
+  .skill-card { padding: 1.2rem .7rem !important; min-width: 0; }
+  .skill-card h3 { font-size: .95rem !important; }
+  .shelf-cat, .case-flow .case-step-label, .overlay-label, .dep-status, .pw-pub, .mp-legend small, .ef-end small { font-size: 12px !important; }
+  .vs-row img { width: 64px !important; }
+  .vs-row .vs-word { font-size: clamp(2.4rem, 14vw, 3.6rem) !important; }
+  .xs-laptop { max-width: 100%; }
+  .sticker { white-space: normal; max-width: calc(100vw - 40px); line-height: 1.2; }
+  .ab-s1, .ab-s2 { position: relative !important; left: auto !important; top: auto !important; bottom: auto !important; display: inline-flex; margin: .5rem .3rem 0 0; }
+}
+@media (max-width: 359px) {
+  .navbar .logo-name { font-size: .95rem !important; }
+  .portfolio-tabs .tab-btn { padding: .65rem .85rem !important; font-size: .85rem !important; }
+}
+
+/* Short landscape screens (phones turned sideways): keep hero text on screen */
+@media (orientation: landscape) and (max-height: 560px) {
+  .hero.hero-layers { height: auto !important; min-height: 100svh !important; max-height: none !important; padding-top: 96px !important; padding-bottom: 36px !important; }
+  .hero-stickers, .hero.hero-layers .hero-aside { display: none !important; }
+  .hl-name { top: 30% !important; font-size: 13vh !important; }
+}
