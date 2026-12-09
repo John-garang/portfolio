@@ -103,8 +103,6 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image><image:loc>https://johngarang.com/static/Pictures/liquid-death-deadliest-stuff-on-earth-ad-still.webp</image:loc></image:image>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/john-ngor-deng-garang-development-trajectory-south-sudan.webp</image:loc></image:image>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/addressing-entrepreneurial-gaps-in-south-sudan.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://johngarang.com/poems</loc>
@@ -133,24 +131,6 @@
         <image:image><image:loc>https://johngarang.com/static/Pictures/bulimi-fund-website.webp</image:loc></image:image>
         <image:image><image:loc>https://johngarang.com/static/Pictures/monedge-home-care-website.webp</image:loc></image:image>
         <image:image><image:loc>https://johngarang.com/static/Pictures/jabal-investment-website.webp</image:loc></image:image>
-    </url>
-    <url>
-        <loc>https://johngarang.com/development-trajectory-south-sudan</loc>
-        <lastmod>2026-11-23</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/john-ngor-deng-garang-development-trajectory-south-sudan.webp</image:loc></image:image>
-    </url>
-    <url>
-        <loc>https://johngarang.com/entrepreneurial-gaps-south-sudan</loc>
-        <lastmod>2026-11-23</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.7</priority>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/addressing-entrepreneurial-gaps-in-south-sudan-opening-image.webp</image:loc></image:image>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/addressing-entrepreneurial-gaps-in-south-sudan-balancing-loops.webp</image:loc></image:image>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/addressing-entrepreneurial-gaps-in-south-sudan-stakeholder-mapping.webp</image:loc></image:image>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/addressing-entrepreneurial-gaps-in-south-sudan-levers-of-change.webp</image:loc></image:image>
-        <image:image><image:loc>https://johngarang.com/static/Pictures/addressing-entrepreneurial-gaps-in-south-sudan-iceberg-model.webp</image:loc></image:image>
     </url>
     <url>
         <loc>https://johngarang.com/liquid-death-cultural-meaning-of-water</loc>

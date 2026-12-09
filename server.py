@@ -87,6 +87,8 @@ class SmartCacheHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         '/article', '/articles', '/blogs',
         '/artefacts', '/artefacts.html',
         '/addressing-entrepreneurial-gaps-south-sudan', '/addressing-entrepreneurial-gaps-south-sudan.html',
+        '/entrepreneurial-gaps-south-sudan', '/entrepreneurial-gaps-south-sudan.html',
+        '/development-trajectory-south-sudan', '/development-trajectory-south-sudan.html',
         '/cape-town-travel-guide', '/cape-town-travel-guide.html',
         # articles retired from My Shelf (Nov 2026)
         '/travels/the-not-a-tourist-price',
