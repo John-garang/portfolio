@@ -402,14 +402,14 @@
                     <span class="rotating-text">Notion</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="project-management">
-                    <img class="rotating-icon skill-logo" src="/static/logos/trello.svg" alt="" width="48" height="48" decoding="async">
+                    <img class="rotating-icon skill-logo" src="/static/logos/asana.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Project Management</span>
-                    <span class="rotating-text">Trello</span>
+                    <span class="rotating-text">Asana</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="email-marketing">
-                    <img class="rotating-icon skill-logo" src="/static/logos/mailchimp.svg" alt="" width="48" height="48" decoding="async">
+                    <img class="rotating-icon skill-logo" src="/static/logos/mailjet.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Email Marketing</span>
-                    <span class="rotating-text">Mailchimp</span>
+                    <span class="rotating-text">Mailjet</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="seo">
                     <img class="rotating-icon skill-logo" src="/static/logos/google.svg" alt="" width="48" height="48" decoding="async">
@@ -422,19 +422,19 @@
                     <span class="rotating-text">Microsoft 365</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="digital-strategy">
-                    <img class="rotating-icon skill-logo" src="/static/logos/google-analytics.svg" alt="" width="48" height="48" decoding="async">
+                    <img class="rotating-icon skill-logo" src="/static/logos/meta.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Digital Strategy</span>
-                    <span class="rotating-text">Google Analytics</span>
+                    <span class="rotating-text">Meta Business Suite</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="content-creation">
-                    <img class="rotating-icon skill-logo" src="/static/logos/premiere.svg" alt="" width="48" height="48" decoding="async">
+                    <img class="rotating-icon skill-logo" src="/static/logos/canva.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Content Creation</span>
-                    <span class="rotating-text">Premiere Pro</span>
+                    <span class="rotating-text">Canva</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="visual-storytelling">
-                    <img class="rotating-icon skill-logo" src="/static/logos/photoshop.svg" alt="" width="48" height="48" decoding="async">
+                    <img class="rotating-icon skill-logo" src="/static/logos/canva.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Visual Storytelling</span>
-                    <span class="rotating-text">Photoshop</span>
+                    <span class="rotating-text">Canva</span>
                 </div>
             </div>
         </div>
@@ -668,17 +668,17 @@
     <script>
         // Interactive Skills Animation
         const skillsData = {
-            'graphic-design': { logos: ["canva", "figma", "photoshop", "illustrator"], texts: ["Canva", "Figma", "Photoshop", "Illustrator"] },
-            'social-media': { logos: ["facebook", "instagram", "linkedin", "x", "youtube", "tiktok"], texts: ["Facebook", "Instagram", "LinkedIn", "X", "YouTube", "TikTok"] },
+            'graphic-design': { logos: ["canva", "figma"], texts: ["Canva", "Figma"] },
+            'social-media': { logos: ["facebook", "instagram", "linkedin", "x", "youtube", "tiktok", "meta"], texts: ["Facebook", "Instagram", "LinkedIn", "X", "YouTube", "TikTok", "Meta Business Suite"] },
             'web-design': { logos: ["html5", "css", "javascript", "react", "wordpress"], texts: ["HTML5", "CSS3", "JavaScript", "React", "WordPress"] },
             'ghost-writing': { logos: ["notion", "grammarly", "medium", "wordpress"], texts: ["Notion", "Grammarly", "Medium", "WordPress"] },
-            'project-management': { logos: ["trello", "asana", "notion", "slack"], texts: ["Trello", "Asana", "Notion", "Slack"] },
-            'email-marketing': { logos: ["mailchimp", "gmail"], texts: ["Mailchimp", "Gmail"] },
+            'project-management': { logos: ["asana", "trello", "notion", "slack"], texts: ["Asana", "Trello", "Notion", "Slack"] },
+            'email-marketing': { logos: ["mailjet", "mailchimp", "gmail"], texts: ["Mailjet", "Mailchimp", "Gmail"] },
             'seo': { logos: ["google", "search-console", "google-analytics", "lighthouse"], texts: ["Google Search", "Search Console", "Google Analytics", "Lighthouse"] },
             'microsoft': { logos: ["microsoft", "teams", "onedrive", "copilot"], texts: ["Microsoft 365", "Teams", "OneDrive", "Copilot"] },
-            'digital-strategy': { logos: ["google-analytics", "meta", "hootsuite", "buffer", "miro"], texts: ["Google Analytics", "Meta Business", "Hootsuite", "Buffer", "Miro"] },
-            'content-creation': { logos: ["premiere", "lightroom", "after-effects", "youtube"], texts: ["Premiere Pro", "Lightroom", "After Effects", "YouTube"] },
-            'visual-storytelling': { logos: ["photoshop", "premiere", "vimeo", "instagram"], texts: ["Photoshop", "Premiere Pro", "Vimeo", "Instagram"] }
+            'digital-strategy': { logos: ["meta", "google-analytics", "hootsuite", "buffer", "miro"], texts: ["Meta Business Suite", "Google Analytics", "Hootsuite", "Buffer", "Miro"] },
+            'content-creation': { logos: ["canva", "youtube", "tiktok", "instagram"], texts: ["Canva", "YouTube", "TikTok", "Instagram"] },
+            'visual-storytelling': { logos: ["canva", "instagram", "youtube", "vimeo"], texts: ["Canva", "Instagram", "YouTube", "Vimeo"] }
         };
 
         // Load static portfolio content
@@ -812,7 +812,6 @@
                 const icon = card.querySelector('.rotating-icon');
                 const text = card.querySelector('.rotating-text');
                 if (!icon || !text) return;
-                if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
                 setTimeout(() => {
                     setInterval(() => {
