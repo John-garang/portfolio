@@ -163,6 +163,11 @@
     <link rel="stylesheet" href="/static/fontawesome.css?v=1.2.1" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/static/fontawesome.css?v=1.2.1"></noscript>
 
     <link rel="stylesheet" href="/static/theme.css?v=7.4.0">
+    <style>
+        .skill-card .skill-logo { width: 48px; height: 48px; object-fit: contain; display: block; margin-bottom: .5rem; transition: opacity .5s ease; }
+        .skill-card .rotating-text { transition: opacity .5s ease; }
+        @media (max-width: 560px) { .skill-card .skill-logo { width: 40px; height: 40px; } }
+    </style>
 </head>
 <body class="page-home">
     <!-- Loading Screen -->
@@ -377,59 +382,59 @@
             
             <div class="skills-grid">
                 <div class="skill-card interactive-card" data-skill="graphic-design">
-                    <i class="fas fa-palette rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/canva.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Graphic Design</span>
-                    <span class="rotating-text">Brand Identity</span>
+                    <span class="rotating-text">Canva</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="social-media">
-                    <i class="fab fa-facebook rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/facebook.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Social Media Management</span>
                     <span class="rotating-text">Facebook</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="web-design">
-                    <i class="fas fa-code rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/html5.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Web Design</span>
                     <span class="rotating-text">HTML5</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="ghost-writing">
-                    <i class="fas fa-pen-fancy rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/notion.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Ghost Writing</span>
-                    <span class="rotating-text">Copywriting</span>
+                    <span class="rotating-text">Notion</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="project-management">
-                    <i class="fas fa-tasks rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/trello.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Project Management</span>
-                    <span class="rotating-text">Planning</span>
+                    <span class="rotating-text">Trello</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="email-marketing">
-                    <i class="fas fa-envelope rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/mailchimp.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Email Marketing</span>
-                    <span class="rotating-text">Newsletters</span>
+                    <span class="rotating-text">Mailchimp</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="seo">
-                    <i class="fas fa-search rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/google.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Search Engine Optimization</span>
-                    <span class="rotating-text">Keywords</span>
+                    <span class="rotating-text">Google Search</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="microsoft">
-                    <i class="fab fa-microsoft rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/microsoft.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Microsoft Office Suites</span>
-                    <span class="rotating-text">Word</span>
+                    <span class="rotating-text">Microsoft 365</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="digital-strategy">
-                    <i class="fas fa-lightbulb rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/google-analytics.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Digital Strategy</span>
-                    <span class="rotating-text">Planning</span>
+                    <span class="rotating-text">Google Analytics</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="content-creation">
-                    <i class="fas fa-edit rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/premiere.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Content Creation</span>
-                    <span class="rotating-text">Photography</span>
+                    <span class="rotating-text">Premiere Pro</span>
                 </div>
                 <div class="skill-card interactive-card" data-skill="visual-storytelling">
-                    <i class="fas fa-images rotating-icon"></i>
+                    <img class="rotating-icon skill-logo" src="/static/logos/photoshop.svg" alt="" width="48" height="48" decoding="async">
                     <span class="skill-title">Visual Storytelling</span>
-                    <span class="rotating-text">Cinematography</span>
+                    <span class="rotating-text">Photoshop</span>
                 </div>
             </div>
         </div>
@@ -663,50 +668,17 @@
     <script>
         // Interactive Skills Animation
         const skillsData = {
-            'graphic-design': {
-                icons: ['fas fa-palette', 'fas fa-paint-brush', 'fas fa-pen-nib', 'fas fa-vector-square', 'fas fa-swatchbook'],
-                texts: ['Brand Identity', 'Logo Creation', 'Print Design', 'Digital Art', 'Color Theory']
-            },
-            'social-media': {
-                icons: ['fab fa-facebook', 'fab fa-instagram', 'fab fa-twitter', 'fab fa-linkedin', 'fab fa-youtube'],
-                texts: ['Facebook', 'Instagram', 'Twitter', 'LinkedIn', 'YouTube']
-            },
-            'web-design': {
-                icons: ['fas fa-code', 'fab fa-html5', 'fab fa-css3-alt', 'fab fa-js-square', 'fas fa-mobile-alt'],
-                texts: ['HTML5', 'CSS3', 'JavaScript', 'Responsive', 'UI/UX']
-            },
-            'ghost-writing': {
-                icons: ['fas fa-pen-fancy', 'fas fa-feather-alt', 'fas fa-scroll', 'fas fa-book-open', 'fas fa-quote-right'],
-                texts: ['Copywriting', 'Blog Posts', 'Articles', 'Content', 'Editing']
-            },
-            'project-management': {
-                icons: ['fas fa-tasks', 'fas fa-project-diagram', 'fas fa-calendar-alt', 'fas fa-users-cog', 'fas fa-clipboard-check'],
-                texts: ['Planning', 'Scheduling', 'Team Lead', 'Delivery', 'Agile']
-            },
-            'email-marketing': {
-                icons: ['fas fa-envelope', 'fas fa-at', 'fas fa-paper-plane', 'fas fa-chart-line', 'fas fa-bullseye'],
-                texts: ['Newsletters', 'Campaigns', 'Automation', 'Analytics', 'A/B Testing']
-            },
-            'seo': {
-                icons: ['fas fa-search', 'fas fa-chart-line', 'fas fa-link', 'fas fa-globe', 'fas fa-rocket'],
-                texts: ['Keywords', 'Rankings', 'Backlinks', 'Analytics', 'Optimization']
-            },
-            'microsoft': {
-                icons: ['fab fa-microsoft', 'fas fa-file-word', 'fas fa-file-excel', 'fas fa-file-powerpoint', 'fas fa-envelope'],
-                texts: ['Word', 'Excel', 'PowerPoint', 'Outlook', 'Teams']
-            },
-            'digital-strategy': {
-                icons: ['fas fa-lightbulb', 'fas fa-chess', 'fas fa-bullseye', 'fas fa-rocket', 'fas fa-brain'],
-                texts: ['Planning', 'Goals', 'Growth', 'Innovation', 'Analytics']
-            },
-            'content-creation': {
-                icons: ['fas fa-edit', 'fas fa-camera', 'fas fa-video', 'fas fa-microphone', 'fas fa-magic'],
-                texts: ['Photography', 'Video', 'Podcasts', 'Creative', 'Editing']
-            },
-            'visual-storytelling': {
-                icons: ['fas fa-images', 'fas fa-film', 'fas fa-eye', 'fas fa-palette', 'fas fa-heart'],
-                texts: ['Cinematography', 'Design', 'Art Direction', 'Emotion', 'Narrative']
-            }
+            'graphic-design': { logos: ["canva", "figma", "photoshop", "illustrator"], texts: ["Canva", "Figma", "Photoshop", "Illustrator"] },
+            'social-media': { logos: ["facebook", "instagram", "linkedin", "x", "youtube", "tiktok"], texts: ["Facebook", "Instagram", "LinkedIn", "X", "YouTube", "TikTok"] },
+            'web-design': { logos: ["html5", "css", "javascript", "react", "wordpress"], texts: ["HTML5", "CSS3", "JavaScript", "React", "WordPress"] },
+            'ghost-writing': { logos: ["notion", "grammarly", "medium", "wordpress"], texts: ["Notion", "Grammarly", "Medium", "WordPress"] },
+            'project-management': { logos: ["trello", "asana", "notion", "slack"], texts: ["Trello", "Asana", "Notion", "Slack"] },
+            'email-marketing': { logos: ["mailchimp", "gmail"], texts: ["Mailchimp", "Gmail"] },
+            'seo': { logos: ["google", "search-console", "google-analytics", "lighthouse"], texts: ["Google Search", "Search Console", "Google Analytics", "Lighthouse"] },
+            'microsoft': { logos: ["microsoft", "teams", "onedrive", "copilot"], texts: ["Microsoft 365", "Teams", "OneDrive", "Copilot"] },
+            'digital-strategy': { logos: ["google-analytics", "meta", "hootsuite", "buffer", "miro"], texts: ["Google Analytics", "Meta Business", "Hootsuite", "Buffer", "Miro"] },
+            'content-creation': { logos: ["premiere", "lightroom", "after-effects", "youtube"], texts: ["Premiere Pro", "Lightroom", "After Effects", "YouTube"] },
+            'visual-storytelling': { logos: ["photoshop", "premiere", "vimeo", "instagram"], texts: ["Photoshop", "Premiere Pro", "Vimeo", "Instagram"] }
         };
 
         // Load static portfolio content
@@ -835,30 +807,31 @@
                 const data = skillsData[skill];
                 if (!data) return;
                 
-                let index = 0;
-                
+                if (data.logos.length < 2) return;
+                let index = 1;
+                const icon = card.querySelector('.rotating-icon');
+                const text = card.querySelector('.rotating-text');
+                if (!icon || !text) return;
+                if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
                 setTimeout(() => {
                     setInterval(() => {
-                        const icon = card.querySelector('.rotating-icon');
-                        const text = card.querySelector('.rotating-text');
-                        
-                        if (icon && text) {
+                        const next = new Image();
+                        const src = `/static/logos/${data.logos[index]}.svg`;
+                        const label = data.texts[index];
+                        index = (index + 1) % data.logos.length;
+                        next.onload = () => {
                             icon.style.opacity = '0';
                             text.style.opacity = '0';
-                            
                             setTimeout(() => {
-                                icon.className = `rotating-icon ${data.icons[index]}`;
-                                text.textContent = data.texts[index];
-                                
-                                setTimeout(() => {
-                                    icon.style.opacity = '1';
-                                    text.style.opacity = '1';
-                                }, 50);
-                                
-                                index = (index + 1) % data.icons.length;
-                            }, 800);
-                        }
-                    }, 4000);
+                                icon.src = src;
+                                text.textContent = label;
+                                icon.style.opacity = '1';
+                                text.style.opacity = '1';
+                            }, 500);
+                        };
+                        next.src = src;
+                    }, 3200);
                 }, cardIndex * 200);
             });
         });
