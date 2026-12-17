@@ -2,7 +2,7 @@
   "name": "@john-garang/portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Digital Marketing Professional Portfolio",
+  "description": "Portfolio of John Ngor Deng Garang, South Sudanese communications professional",
   "main": "templates/index.html",
   "scripts": {
     "start": "python3 server.py",

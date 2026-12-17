@@ -1,3 +1,3 @@
 #!/bin/bash
 # Static file server for portfolio
-python3 server.py
+cd "$(dirname "$0")" && exec python3 server.py

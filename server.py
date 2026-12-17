@@ -26,6 +26,9 @@ MIME = {
     '.ttf': 'font/ttf', '.pdf': 'application/pdf',
 }
 
+# Paths below are relative to the project folder, so work from there wherever the server is started
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+
 SITE_ROOT = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'templates'))
 _gzip_cache = {}
 _gzip_lock = threading.Lock()
