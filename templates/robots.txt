@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin-login
-Disallow: /admin-dashboard
 
 Sitemap: https://johngarang.com/sitemap.xml
