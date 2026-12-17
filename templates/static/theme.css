@@ -44,8 +44,10 @@
     --serif: 'EB Garamond', Garamond, Georgia, serif;
     --note: 'Amatic SC', 'Caveat', cursive;
     --r: 18px;
-    --static: url('/static/Pictures/texture-static-grey-256.webp');
-    --static-dark: url('/static/Pictures/texture-static-dark-256.webp');
+    /* TV-static noise, generated in the browser (SVG): sharp on every screen, tiles without seams.
+       Grey averages #dfdfdf, dark #0f0f0f, the same tones as the old texture images. */
+    --static: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 256 256'%3E%3Cfilter id='s' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='2' seed='4' stitchTiles='stitch' result='f'/%3E%3CfeColorMatrix in='f' values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1' result='fg'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='11' stitchTiles='stitch' result='m'/%3E%3CfeColorMatrix in='m' values='0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1' result='mg'/%3E%3CfeComposite in='fg' in2='mg' operator='arithmetic' k2='0.93' k3='0.07'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='0.2377' intercept='0.7557'/%3E%3CfeFuncG type='linear' slope='0.2377' intercept='0.7557'/%3E%3CfeFuncB type='linear' slope='0.2377' intercept='0.7557'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23s)'/%3E%3C/svg%3E");
+    --static-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 256 256'%3E%3Cfilter id='s' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='2' seed='4' stitchTiles='stitch' result='f'/%3E%3CfeColorMatrix in='f' values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1' result='fg'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='11' stitchTiles='stitch' result='m'/%3E%3CfeColorMatrix in='m' values='0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1' result='mg'/%3E%3CfeComposite in='fg' in2='mg' operator='arithmetic' k2='0.93' k3='0.07'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='0.2017' intercept='-0.042'/%3E%3CfeFuncG type='linear' slope='0.2017' intercept='-0.042'/%3E%3CfeFuncB type='linear' slope='0.2017' intercept='-0.042'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23s)'/%3E%3C/svg%3E");
     --blob: 42% 58% 63% 37% / 41% 44% 56% 59%;
 }
 
@@ -510,7 +512,7 @@ body h1 span:not(.sticker), body h2 span:not(.sticker), body h3 span:not(.sticke
 
 /* CV page call-out as a dark slide */
 .cv-page { background-color: #dcdcdc !important; background-image: var(--static) !important; background-size: 256px !important; }
-.cv-cta { background: #0e0e10 url('/static/Pictures/texture-static-dark-256.webp') !important; background-size: 256px !important; border-radius: 22px !important; box-shadow: 10px 10px 0 var(--blue) !important; }
+.cv-cta { background: #0e0e10 var(--static-dark) !important; background-size: 256px !important; border-radius: 22px !important; box-shadow: 10px 10px 0 var(--blue) !important; }
 .cv-cta h2 { font-family: var(--display) !important; font-weight: 400 !important; text-transform: uppercase; font-size: clamp(2.2rem, 4vw, 3.2rem) !important; color: #fff !important; }
 .cv-cta p { color: rgba(255,255,255,.8) !important; }
 .cv-cta .btn-cv { background: #fff !important; color: var(--ink) !important; border-radius: 999px !important; }
