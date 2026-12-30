@@ -167,6 +167,23 @@
         .skill-card .skill-logo { width: 48px; height: 48px; object-fit: contain; display: block; margin-bottom: .5rem; transition: opacity .5s ease; }
         .skill-card .rotating-text { transition: opacity .5s ease; }
         @media (max-width: 560px) { .skill-card .skill-logo { width: 40px; height: 40px; } }
+        /* My 2026: the film */
+        .film-slide { background: #0d0d0e var(--static-dark) !important; padding: 96px 0 104px !important; }
+        .film-head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.5rem 4rem; align-items: end; margin-bottom: 2.4rem; }
+        .film-head .section-tag { margin-bottom: 1.1rem; }
+        .film-slide .film-head h2 { color: #fff !important; margin: 0; }
+        .film-slide .film-head p { color: rgba(255,255,255,.78) !important; font-size: 1.1rem; line-height: 1.6; margin: 0; }
+        .film-player { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 7px; overflow: hidden; background: #06405a; box-shadow: 0 40px 80px -36px rgba(0,0,0,.9); }
+        .film-player img, .film-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+        .film-player img { transition: transform .6s ease; }
+        .film-play { position: absolute; left: 50%; top: 50%; width: clamp(64px, 8vw, 104px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: var(--red); display: grid; place-items: center; box-shadow: 0 18px 44px rgba(0,0,0,.45); transition: transform .25s ease; }
+        .film-play svg { width: 38%; height: 38%; margin-left: 8%; fill: #fff; }
+        a.film-player:hover img { transform: scale(1.02); }
+        a.film-player:hover .film-play { transform: translate(-50%, -50%) scale(1.08); }
+        a.film-player:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
+        .film-later .film-slide:not(.film-placed) { display: none; }
+        @media (max-width: 800px) { .film-slide { padding: 64px 0 72px !important; } .film-head { grid-template-columns: 1fr; margin-bottom: 1.6rem; } }
+        @media (prefers-reduced-motion: reduce) { .film-player img, .film-play { transition: none; } }
     </style>
 </head>
 <body class="page-home">
@@ -228,6 +245,42 @@
             </div>
         </div>
     </section>
+
+    <!-- My 2026, the film. Sits here until the end of 15 January 2027 (Paris time), then moves itself below "Visual storytelling".
+         To change the date, edit the line below. -->
+    <script>if (Date.now() >= Date.parse('2027-01-16T00:00:00+01:00')) document.documentElement.classList.add('film-later');</script>
+    <section class="film-slide on-dark" id="my-2026" aria-label="My 2026, the film">
+        <div class="container">
+            <div class="film-head">
+                <div>
+                    <span class="section-tag">New film</span>
+                    <h2 class="section-title">My 2026, in two and a half <span class="blue">minutes</span></h2>
+                </div>
+                <p>364 ugly and beautiful days, and I can't document them all, but these are the yeses that made this year's noes quiet. 2023 was my best year, then it became '24, then '25, then '26, and I have no doubt the next one will follow the pattern.</p>
+            </div>
+            <a class="film-player" href="https://www.youtube.com/watch?v=4RTFaFKi9s0" data-film="4RTFaFKi9s0" aria-label="Play the film: My 2026">
+                <img src="/static/Pictures/my-2026-film-1600.webp" srcset="/static/Pictures/my-2026-film-800.webp 800w, /static/Pictures/my-2026-film-1600.webp 1600w" sizes="(max-width: 1240px) 94vw, 1160px" alt="My 2026. 26 noes. I kept applying. John Ngor Deng Garang smiling in a blue suit." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z"/></svg></span>
+            </a>
+        </div>
+    </section>
+    <script>
+        /* YouTube loads only when someone presses play */
+        document.querySelector('.film-player').addEventListener('click', function (e) {
+            if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+            e.preventDefault();
+            var box = document.createElement('div'), f = document.createElement('iframe');
+            box.className = 'film-player';
+            f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.film + '?autoplay=1&rel=0&playsinline=1';
+            f.title = 'My 2026, the film';
+            f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
+            f.referrerPolicy = 'strict-origin-when-cross-origin';
+            f.allowFullscreen = true;
+            box.appendChild(f);
+            this.replaceWith(box);
+            f.focus();
+        });
+    </script>
 
     <!-- Welcome Section -->
     <section class="welcome tex-grey">
@@ -507,6 +560,15 @@
         </div>
         <div class="lens-pill"><span>♡ Like</span><i></i><span>Share</span><i></i><span>Save</span></div>
     </section>
+    <script>
+        /* after 15 January 2027 the film lives here */
+        if (document.documentElement.classList.contains('film-later')) {
+            var film = document.getElementById('my-2026');
+            document.currentScript.before(film);
+            film.classList.add('film-placed');
+            film.querySelector('.section-tag').textContent = 'Film';
+        }
+    </script>
 
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio tex-grey">
