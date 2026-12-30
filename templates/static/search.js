@@ -13,6 +13,7 @@ const searchData = [
     { title: 'Services', url: 'services', desc: 'Professional services offered', keywords: 'services consulting design development' },
     { title: 'Contact', url: 'contact', desc: 'Get in touch and contact information', keywords: 'contact email phone reach out' },
     { title: 'Academia', url: 'academia', desc: 'Academic essays and research papers', keywords: 'academia research essays papers sciences po alu' },
+    { title: 'Analyzing South Sudan\'s Talent Pipeline Gap', url: 'talent-pipeline-gap-south-sudan', desc: 'Academia \u00b7 Research paper', keywords: 'south sudan youth unemployment skills labour market thesis research paper juba alu' },
     { title: 'How Liquid Death Redefines the Cultural Meaning of Water', url: 'liquid-death-cultural-meaning-of-water', desc: 'Academia \u00b7 Brand analysis essay', keywords: 'liquid death branding cultural codes schroeder visual rhetoric advertising water marketing brand analysis essay' },
     { title: 'Development Trajectory of South Sudan', url: 'development-trajectory-south-sudan', desc: 'Academia \u00b7 Political economy', keywords: 'south sudan development vision 2063 economy research' },
     { title: 'Addressing Entrepreneurial Gaps in South Sudan', url: 'entrepreneurial-gaps-south-sudan', desc: 'Academia \u00b7 Systems thinking', keywords: 'south sudan entrepreneurship students systems thinking research' },
