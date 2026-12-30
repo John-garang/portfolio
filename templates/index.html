@@ -47,22 +47,49 @@
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://johngarang.com/#person",
       "name": "John Ngor Deng Garang",
-      "alternateName": ["John Garang", "John N.D. Garang", "John Ngor Garang"],
+      "alternateName": [
+        "John Garang",
+        "John N.D. Garang",
+        "John Ngor Garang"
+      ],
       "url": "https://johngarang.com",
       "image": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-profile-photo.webp",
       "jobTitle": "Communications Professional",
       "worksFor": [
-        { "@type": "EducationalOrganization", "name": "Sciences Po — Paris School of International Affairs (PSIA)", "url": "https://www.sciencespo.fr/psia/" },
-        { "@type": "Organization", "name": "UrbanGeekz", "url": "https://urbangeekz.com" }
-      ],
-      "description": "John Ngor Deng Garang is a South Sudanese Communications Specialist, poet, and digital strategist. Mastercard Foundation Scholar at Sciences Po France (School of Management and Impact) and alumnus of the African Leadership University with a First Class Honours degree in Entrepreneurial Leadership. CNN Academy Fellow, UNLEASH Global Innovation Lab talent, YALI alumnus, and Africa global winner (first place) of the Wax Poetry and Art Legends of Shakespeare's Pen: Poetry Battle 2026, with his poem A Fool of Warmth.",
-      "nationality": { "@type": "Country", "name": "South Sudan" },
-      "alumniOf": [
         {
           "@type": "EducationalOrganization",
+          "name": "Sciences Po — Paris School of International Affairs (PSIA)",
+          "url": "https://www.sciencespo.fr/psia/"
+        },
+        {
+          "@type": "Organization",
+          "name": "UrbanGeekz",
+          "url": "https://urbangeekz.com"
+        }
+      ],
+      "description": "John Ngor Deng Garang is a South Sudanese Communications Specialist, poet, and digital strategist. Mastercard Foundation Scholar at Sciences Po France (School of Management and Impact) and alumnus of the African Leadership University (ALU) in Kigali, Rwanda, with a First Class Honours degree in Entrepreneurial Leadership. CNN Academy Fellow, UNLEASH Global Innovation Lab talent, YALI alumnus, and Africa global winner (first place) of the Wax Poetry and Art Legends of Shakespeare's Pen: Poetry Battle 2026, with his poem A Fool of Warmth.",
+      "nationality": {
+        "@type": "Country",
+        "name": "South Sudan"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://www.wikidata.org/entity/Q25104613",
           "name": "African Leadership University",
-          "sameAs": "https://www.alueducation.com"
+          "alternateName": "ALU",
+          "url": "https://www.alueducation.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kigali",
+            "addressCountry": "RW"
+          },
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q25104613",
+            "https://en.wikipedia.org/wiki/African_Leadership_University"
+          ]
         },
         {
           "@type": "EducationalOrganization",
@@ -75,48 +102,110 @@
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Bachelor of Entrepreneurial Leadership, First Class Honours",
-          "recognizedBy": { "@type": "EducationalOrganization", "name": "African Leadership University" }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Master of Communications, Media, and Creative Industries",
-          "recognizedBy": { "@type": "EducationalOrganization", "name": "Sciences Po", "department": "School of Management and Impact" }
+          "recognizedBy": {
+            "@id": "https://www.wikidata.org/entity/Q25104613"
+          }
         },
         {
           "@type": "EducationalOccupationalCredential",
           "name": "Mastercard Foundation Scholar",
-          "recognizedBy": { "@type": "Organization", "name": "Mastercard Foundation", "sameAs": "https://mastercardfdn.org" },
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Mastercard Foundation",
+            "sameAs": "https://mastercardfdn.org"
+          },
           "description": "Mastercard Foundation Scholar at African Leadership University and Sciences Po France"
         }
       ],
       "affiliation": [
-        { "@type": "Organization", "name": "Africa Careers Network" },
-        { "@type": "Organization", "name": "Jetstream Global" },
-        { "@type": "Organization", "name": "Silicon High School" },
-        { "@type": "Organization", "name": "ALU Global Learning Experiences" },
-        { "@type": "Organization", "name": "African Leadership Academy" },
-        { "@type": "EducationalOrganization", "name": "Sciences Po — Paris School of International Affairs" },
-        { "@type": "Organization", "name": "UrbanGeekz" },
-        { "@type": "Organization", "name": "Education Bridge" },
-        { "@type": "Organization", "name": "Ashinaga Foundation" },
-        { "@type": "Organization", "name": "African Leadership University" },
-        { "@type": "Organization", "name": "Creative Connect" },
-        { "@type": "Organization", "name": "Surplus People Project" },
-        { "@type": "Organization", "name": "Nala Feminist Collective" },
-        { "@type": "Organization", "name": "CNN Academy" },
-        { "@type": "Organization", "name": "UNLEASH Global Innovation Lab" },
-        { "@type": "Organization", "name": "Young African Leaders Initiative" },
-        { "@type": "Organization", "name": "Take Action Lab - Tilting Futures" }
+        {
+          "@type": "Organization",
+          "name": "Africa Careers Network"
+        },
+        {
+          "@type": "Organization",
+          "name": "Jetstream Global"
+        },
+        {
+          "@type": "Organization",
+          "name": "Silicon High School"
+        },
+        {
+          "@type": "Organization",
+          "name": "ALU Global Learning Experiences"
+        },
+        {
+          "@type": "Organization",
+          "name": "African Leadership Academy"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Sciences Po — Paris School of International Affairs"
+        },
+        {
+          "@type": "Organization",
+          "name": "UrbanGeekz"
+        },
+        {
+          "@type": "Organization",
+          "name": "Education Bridge"
+        },
+        {
+          "@type": "Organization",
+          "name": "Ashinaga Foundation"
+        },
+        {
+          "@type": "Organization",
+          "name": "African Leadership University"
+        },
+        {
+          "@type": "Organization",
+          "name": "Creative Connect"
+        },
+        {
+          "@type": "Organization",
+          "name": "Surplus People Project"
+        },
+        {
+          "@type": "Organization",
+          "name": "Nala Feminist Collective"
+        },
+        {
+          "@type": "Organization",
+          "name": "CNN Academy"
+        },
+        {
+          "@type": "Organization",
+          "name": "UNLEASH Global Innovation Lab"
+        },
+        {
+          "@type": "Organization",
+          "name": "Young African Leaders Initiative"
+        },
+        {
+          "@type": "Organization",
+          "name": "Take Action Lab - Tilting Futures"
+        }
       ],
       "knowsAbout": [
-        "Media and Communications", "Digital Marketing", "Content Creation",
-        "Brand Storytelling", "Graphic Design", "Web Development",
-        "Poetry", "Strategic Communications", "Creative Industries"
+        "Media and Communications",
+        "Digital Marketing",
+        "Content Creation",
+        "Brand Storytelling",
+        "Graphic Design",
+        "Web Development",
+        "Poetry",
+        "Strategic Communications",
+        "Creative Industries"
       ],
       "sameAs": [
         "https://johngarang.com",
         "https://www.wikidata.org/wiki/Q140194416",
         "https://www.linkedin.com/in/j-garang/",
+        "https://www.youtube.com/@j.garang",
+        "https://orcid.org/0009-0008-5017-7812",
+        "https://allpoetry.com/John_Ngor_Deng_Garang",
+        "https://johngarang.cv",
         "https://x.com/John_Ngor_Deng",
         "https://medium.com/@j.garang",
         "https://www.facebook.com/ngor.johngarang",
@@ -130,8 +219,34 @@
       ],
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Kigali",
-        "addressCountry": "RW"
+        "addressLocality": "Paris",
+        "addressCountry": "FR"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "@id": "https://johngarang.com/#video-4RTFaFKi9s0",
+      "name": "John Ngor Deng Garang | My 2026 Recap",
+      "description": "John Ngor Deng Garang looks back on his 2026: 26 rejections, then Sciences Po, the Mastercard Foundation Scholars Program and a new life in Paris.",
+      "uploadDate": "2026-12-30T03:25:34-08:00",
+      "duration": "PT2M28S",
+      "thumbnailUrl": "https://johngarang.com/static/Pictures/my-2026-film-1600.webp",
+      "embedUrl": "https://www.youtube.com/embed/4RTFaFKi9s0",
+      "url": "https://www.youtube.com/watch?v=4RTFaFKi9s0",
+      "about": {
+        "@id": "https://johngarang.com/#person"
+      },
+      "actor": {
+        "@id": "https://johngarang.com/#person"
+      },
+      "publisher": {
+        "@id": "https://johngarang.com/#person"
+      },
+      "creator": {
+        "@id": "https://johngarang.com/#person"
       }
     }
     </script>
@@ -258,7 +373,7 @@
                 </div>
                 <p>364 ugly and beautiful days, and I can't document them all, but these are the yeses that made this year's noes quiet. 2023 was my best year, then it became '24, then '25, then '26, and I have no doubt the next one will follow the pattern.</p>
             </div>
-            <a class="film-player" href="https://www.youtube.com/watch?v=4RTFaFKi9s0" data-film="4RTFaFKi9s0" aria-label="Play the film: My 2026">
+            <a class="film-player" href="https://www.youtube.com/watch?v=4RTFaFKi9s0" data-film="4RTFaFKi9s0" data-title="My 2026, the film" aria-label="Play the film: My 2026">
                 <img src="/static/Pictures/my-2026-film-1600.webp" srcset="/static/Pictures/my-2026-film-800.webp 800w, /static/Pictures/my-2026-film-1600.webp 1600w" sizes="(max-width: 1240px) 94vw, 1160px" alt="My 2026. 26 noes. I kept applying. John Ngor Deng Garang smiling in a blue suit." width="1600" height="900" loading="lazy" decoding="async">
                 <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z"/></svg></span>
             </a>
@@ -266,18 +381,19 @@
     </section>
     <script>
         /* YouTube loads only when someone presses play */
-        document.querySelector('.film-player').addEventListener('click', function (e) {
-            if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest('a.film-player');
+            if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
             e.preventDefault();
             var box = document.createElement('div'), f = document.createElement('iframe');
             box.className = 'film-player';
-            f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.film + '?autoplay=1&rel=0&playsinline=1';
-            f.title = 'My 2026, the film';
+            f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.film + '?autoplay=1&rel=0&playsinline=1';
+            f.title = a.dataset.title;
             f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
             f.referrerPolicy = 'strict-origin-when-cross-origin';
             f.allowFullscreen = true;
             box.appendChild(f);
-            this.replaceWith(box);
+            a.replaceWith(box);
             f.focus();
         });
     </script>

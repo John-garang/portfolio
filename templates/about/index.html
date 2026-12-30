@@ -48,24 +48,116 @@
       "url": "https://johngarang.com/about",
       "mainEntity": {
         "@type": "Person",
+        "@id": "https://johngarang.com/#person",
         "name": "John Ngor Deng Garang",
-        "alternateName": ["John Garang", "John N.D. Garang"],
+        "alternateName": [
+          "John Garang",
+          "John N.D. Garang"
+        ],
         "url": "https://johngarang.com",
         "image": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-profile-picture.webp",
         "jobTitle": "Digital Communications Professional",
         "description": "South Sudanese communications professional, designer, and Mastercard Foundation Scholar. ALU First Class Honours graduate, now pursuing a Master of Communications, Media and Creative Industries at Sciences Po France.",
-        "nationality": {"@type": "Country", "name": "South Sudan"},
+        "nationality": {
+          "@type": "Country",
+          "name": "South Sudan"
+        },
         "alumniOf": [
-          {"@type": "EducationalOrganization", "name": "African Leadership University", "address": {"@type": "PostalAddress", "addressLocality": "Kigali", "addressCountry": "RW"}},
-          {"@type": "EducationalOrganization", "name": "Sciences Po", "address": {"@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR"}}
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.wikidata.org/entity/Q25104613",
+            "name": "African Leadership University",
+            "alternateName": "ALU",
+            "url": "https://www.alueducation.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kigali",
+              "addressCountry": "RW"
+            },
+            "sameAs": [
+              "https://www.wikidata.org/wiki/Q25104613",
+              "https://en.wikipedia.org/wiki/African_Leadership_University"
+            ]
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "Sciences Po",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Paris",
+              "addressCountry": "FR"
+            }
+          }
         ],
         "sameAs": [
           "https://johngarang.com",
+          "https://www.wikidata.org/wiki/Q140194416",
           "https://www.linkedin.com/in/j-garang/",
+          "https://www.youtube.com/@j.garang",
+          "https://orcid.org/0009-0008-5017-7812",
+          "https://allpoetry.com/John_Ngor_Deng_Garang",
+          "https://johngarang.cv",
           "https://x.com/John_Ngor_Deng",
-          "https://www.wikidata.org/wiki/Q140194416"
+          "https://medium.com/@j.garang",
+          "https://www.facebook.com/ngor.johngarang",
+          "https://www.instagram.com/johngarang.official/",
+          "https://www.researchgate.net/profile/John-Garang",
+          "https://scholar.google.com/citations?user=dz8mbggAAAAJ&hl=en&oi=ao",
+          "https://waxpoetryart.com/shakespearespen/2026/",
+          "https://waxpoetryart.com/nigeria/published/2026-2-johnndgarang.html",
+          "https://www.poetrysoup.com/poems_poets/poems_by_poet_read.aspx?ID=164105",
+          "https://www.google.com/search?kgmid=/g/11z8tprdf9"
         ]
       }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "VideoObject",
+          "@id": "https://johngarang.com/about#video-ZPIKQcF2RW0",
+          "name": "John Unfiltered. So, How did he do it?",
+          "description": "John Ngor Deng Garang in conversation with Kaya on The Open Floor podcast.",
+          "uploadDate": "2026-08-10T12:31:56-07:00",
+          "duration": "PT53M31S",
+          "thumbnailUrl": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-open-floor-podcast.webp",
+          "embedUrl": "https://www.youtube.com/embed/ZPIKQcF2RW0",
+          "url": "https://www.youtube.com/watch?v=ZPIKQcF2RW0",
+          "about": {
+            "@id": "https://johngarang.com/#person"
+          },
+          "actor": {
+            "@id": "https://johngarang.com/#person"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "The Open Floor with Kaya",
+            "url": "https://www.youtube.com/@kayakueth"
+          }
+        },
+        {
+          "@type": "VideoObject",
+          "@id": "https://johngarang.com/about#video-LVSclXAKx3k",
+          "name": "How ALU Alumni Juggle Leadership & Entrepreneurship: John’s Story",
+          "description": "African Leadership University speaks with its graduate John Ngor Deng Garang about his work in communications and entrepreneurship.",
+          "uploadDate": "2026-08-13T17:11:59-07:00",
+          "duration": "PT3M20S",
+          "thumbnailUrl": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-alu-alumni-video.webp",
+          "embedUrl": "https://www.youtube.com/embed/LVSclXAKx3k",
+          "url": "https://www.youtube.com/watch?v=LVSclXAKx3k",
+          "about": {
+            "@id": "https://johngarang.com/#person"
+          },
+          "actor": {
+            "@id": "https://johngarang.com/#person"
+          },
+          "publisher": {
+            "@id": "https://www.wikidata.org/entity/Q25104613"
+          }
+        }
+      ]
     }
     </script>
     <link rel="preload" as="image" href="/static/Pictures/john-ngor-deng-garang-about-background-mobile.webp" media="(max-aspect-ratio: 3/4)" fetchpriority="high">
@@ -214,6 +306,25 @@
             .bio-grid { gap: 8px !important; }
             .bio-card { border-left: none !important; border-right: none !important; }
         }
+        /* Interviews: click to play */
+        .film-player { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 7px; overflow: hidden; background: #06405a; box-shadow: 0 40px 80px -36px rgba(0,0,0,.9); }
+        .film-player img, .film-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+        .film-player img { transition: transform .6s ease; }
+        .film-play { position: absolute; left: 50%; top: 50%; width: clamp(64px, 8vw, 104px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: var(--red); display: grid; place-items: center; box-shadow: 0 18px 44px rgba(0,0,0,.45); transition: transform .25s ease; }
+        .film-play svg { width: 38%; height: 38%; margin-left: 8%; fill: #fff; }
+        a.film-player:hover img { transform: scale(1.02); }
+        a.film-player:hover .film-play { transform: translate(-50%, -50%) scale(1.08); }
+        a.film-player:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
+        .talks { background: #0d0d0e var(--static-dark) !important; padding: 96px 0 104px !important; }
+        section.talks > .container > h2.section-title { color: #fff !important; margin: 0 0 2.2rem; }
+        .talks .section-tag { margin-bottom: 1.1rem; }
+        .talks-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+        .talk .film-play { left: 1.2rem; top: auto; bottom: 1.2rem; width: 64px; transform: none; }
+        .talk a.film-player:hover .film-play { transform: scale(1.08); }
+        .talks .talk h3 { color: #fff !important; font-size: 1.3rem; line-height: 1.3; margin: 1.2rem 0 .4rem; }
+        .talks .talk p { color: rgba(255,255,255,.72) !important; margin: 0; font-size: 1rem; line-height: 1.55; }
+        @media (max-width: 800px) { .talks { padding: 64px 0 72px !important; } .talks-grid { grid-template-columns: 1fr; } }
+        @media (prefers-reduced-motion: reduce) { .film-player img, .film-play { transition: none; } }
     </style>
     <link rel="stylesheet" href="/static/theme.css?v=7.4.0">
 </head>
@@ -379,6 +490,50 @@
             </div>
         </div>
     </section>
+
+    <!-- Interviews -->
+    <section class="talks on-dark" id="interviews" aria-label="Interviews with John Ngor Deng Garang">
+        <div class="container">
+            <span class="section-tag">On camera</span>
+            <h2 class="section-title">In <span class="blue">conversation</span></h2>
+            <div class="talks-grid">
+                <article class="talk">
+                    <a class="film-player" href="https://www.youtube.com/watch?v=ZPIKQcF2RW0" data-film="ZPIKQcF2RW0" data-title="John, unfiltered: how did he do it?" aria-label="Play: John, unfiltered: how did he do it?">
+                        <img src="/static/Pictures/john-ngor-deng-garang-open-floor-podcast.webp" alt="John Ngor Deng Garang in conversation with Kaya on The Open Floor podcast" width="1120" height="630" loading="lazy" decoding="async">
+                        <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z"/></svg></span>
+                    </a>
+                    <h3>John, unfiltered: how did he do it?</h3>
+                    <p>The Open Floor with Kaya. A long conversation about how I got here. 53 minutes.</p>
+                </article>
+                <article class="talk">
+                    <a class="film-player" href="https://www.youtube.com/watch?v=LVSclXAKx3k" data-film="LVSclXAKx3k" data-title="How ALU alumni juggle leadership and entrepreneurship" aria-label="Play: How ALU alumni juggle leadership and entrepreneurship">
+                        <img src="/static/Pictures/john-ngor-deng-garang-alu-alumni-video.webp" alt="John Ngor Deng Garang speaking at the African Leadership University campus" width="1120" height="630" loading="lazy" decoding="async">
+                        <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z"/></svg></span>
+                    </a>
+                    <h3>How ALU alumni juggle leadership and entrepreneurship</h3>
+                    <p>African Leadership University. My day, my work and what ALU taught me about flexibility. 3 minutes.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <script>
+        /* YouTube loads only when someone presses play */
+        document.addEventListener('click', function (e) {
+            var a = e.target.closest('a.film-player');
+            if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+            e.preventDefault();
+            var box = document.createElement('div'), f = document.createElement('iframe');
+            box.className = 'film-player';
+            f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.film + '?autoplay=1&rel=0&playsinline=1';
+            f.title = a.dataset.title;
+            f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
+            f.referrerPolicy = 'strict-origin-when-cross-origin';
+            f.allowFullscreen = true;
+            box.appendChild(f);
+            a.replaceWith(box);
+            f.focus();
+        });
+    </script>
 
     <!-- Get in touch -->
     <section class="ab-connect">
