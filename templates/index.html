@@ -227,73 +227,27 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "VideoObject",
-          "@id": "https://johngarang.com/#video-ZPIKQcF2RW0",
-          "name": "John Unfiltered. So, How did he do it?",
-          "description": "John Ngor Deng Garang in conversation with Kaya on The Open Floor podcast.",
-          "uploadDate": "2026-08-10T12:31:56-07:00",
-          "duration": "PT53M31S",
-          "thumbnailUrl": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-open-floor-podcast.webp",
-          "embedUrl": "https://www.youtube.com/embed/ZPIKQcF2RW0",
-          "url": "https://www.youtube.com/watch?v=ZPIKQcF2RW0",
-          "about": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "actor": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "The Open Floor with Kaya",
-            "url": "https://www.youtube.com/@kayakueth"
-          }
-        },
-        {
-          "@type": "VideoObject",
-          "@id": "https://johngarang.com/#video-LVSclXAKx3k",
-          "name": "How ALU Alumni Juggle Leadership & Entrepreneurship: John’s Story",
-          "description": "African Leadership University speaks with its graduate John Ngor Deng Garang about his work in communications and entrepreneurship.",
-          "uploadDate": "2026-08-13T17:11:59-07:00",
-          "duration": "PT3M20S",
-          "thumbnailUrl": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-alu-alumni-video.webp",
-          "embedUrl": "https://www.youtube.com/embed/LVSclXAKx3k",
-          "url": "https://www.youtube.com/watch?v=LVSclXAKx3k",
-          "about": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "actor": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "publisher": {
-            "@id": "https://www.wikidata.org/entity/Q25104613"
-          }
-        },
-        {
-          "@type": "VideoObject",
-          "@id": "https://johngarang.com/#video-4RTFaFKi9s0",
-          "name": "John Ngor Deng Garang | My 2026 Recap",
-          "description": "John Ngor Deng Garang looks back on his 2026: 26 rejections, then Sciences Po, the Mastercard Foundation Scholars Program and a new life in Paris.",
-          "uploadDate": "2026-12-30T03:25:34-08:00",
-          "duration": "PT2M28S",
-          "thumbnailUrl": "https://johngarang.com/static/Pictures/my-2026-film-1600.webp",
-          "embedUrl": "https://www.youtube.com/embed/4RTFaFKi9s0",
-          "url": "https://www.youtube.com/watch?v=4RTFaFKi9s0",
-          "about": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "actor": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "publisher": {
-            "@id": "https://johngarang.com/#person"
-          },
-          "creator": {
-            "@id": "https://johngarang.com/#person"
-          }
-        }
-      ]
+      "@type": "VideoObject",
+      "@id": "https://johngarang.com/#video-4RTFaFKi9s0",
+      "name": "John Ngor Deng Garang | My 2026 Recap",
+      "description": "John Ngor Deng Garang looks back on his 2026: 26 rejections, then Sciences Po, the Mastercard Foundation Scholars Program and a new life in Paris.",
+      "uploadDate": "2026-12-30T03:25:34-08:00",
+      "duration": "PT2M28S",
+      "thumbnailUrl": "https://johngarang.com/static/Pictures/my-2026-film-1600.webp",
+      "embedUrl": "https://www.youtube.com/embed/4RTFaFKi9s0",
+      "url": "https://www.youtube.com/watch?v=4RTFaFKi9s0",
+      "about": {
+        "@id": "https://johngarang.com/#person"
+      },
+      "actor": {
+        "@id": "https://johngarang.com/#person"
+      },
+      "publisher": {
+        "@id": "https://johngarang.com/#person"
+      },
+      "creator": {
+        "@id": "https://johngarang.com/#person"
+      }
     }
     </script>
 
@@ -343,16 +297,7 @@
         a.film-player:hover .film-play { transform: translate(-50%, -50%) scale(1.08); }
         a.film-player:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; }
         .film-later .film-slide:not(.film-placed) { display: none; }
-        /* Interviews */
-        .talks { background: #0d0d0e var(--static-dark) !important; padding: 96px 0 104px !important; }
-        section.talks > .container > h2.section-title { color: #fff !important; margin: 0 0 2.2rem; }
-        .talks .section-tag { margin-bottom: 1.1rem; }
-        .talks-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
-        .talk .film-play { left: 1.2rem; top: auto; bottom: 1.2rem; width: 64px; transform: none; }
-        .talk a.film-player:hover .film-play { transform: scale(1.08); }
-        .talks .talk h3 { color: #fff !important; font-size: 1.3rem; line-height: 1.3; margin: 1.2rem 0 .4rem; }
-        .talks .talk p { color: rgba(255,255,255,.72) !important; margin: 0; font-size: 1rem; line-height: 1.55; }
-        @media (max-width: 800px) { .film-slide, .talks { padding: 64px 0 72px !important; } .talks-grid { grid-template-columns: 1fr; } .film-head { grid-template-columns: 1fr; margin-bottom: 1.6rem; } }
+        @media (max-width: 800px) { .film-slide { padding: 64px 0 72px !important; } .film-head { grid-template-columns: 1fr; margin-bottom: 1.6rem; } }
         @media (prefers-reduced-motion: reduce) { .film-player img, .film-play { transition: none; } }
     </style>
 </head>
@@ -740,32 +685,6 @@
             film.querySelector('.section-tag').textContent = 'Film';
         }
     </script>
-    <!-- Interviews -->
-    <section class="talks on-dark" id="interviews" aria-label="Interviews with John Ngor Deng Garang">
-        <div class="container">
-            <span class="section-tag">On camera</span>
-            <h2 class="section-title">In <span class="blue">conversation</span></h2>
-            <div class="talks-grid">
-                <article class="talk">
-                    <a class="film-player" href="https://www.youtube.com/watch?v=ZPIKQcF2RW0" data-film="ZPIKQcF2RW0" data-title="John, unfiltered: how did he do it?" aria-label="Play: John, unfiltered: how did he do it?">
-                        <img src="/static/Pictures/john-ngor-deng-garang-open-floor-podcast.webp" alt="John Ngor Deng Garang in conversation with Kaya on The Open Floor podcast" width="1120" height="630" loading="lazy" decoding="async">
-                        <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z"/></svg></span>
-                    </a>
-                    <h3>John, unfiltered: how did he do it?</h3>
-                    <p>The Open Floor with Kaya. A long conversation about how I got here. 53 minutes.</p>
-                </article>
-                <article class="talk">
-                    <a class="film-player" href="https://www.youtube.com/watch?v=LVSclXAKx3k" data-film="LVSclXAKx3k" data-title="How ALU alumni juggle leadership and entrepreneurship" aria-label="Play: How ALU alumni juggle leadership and entrepreneurship">
-                        <img src="/static/Pictures/john-ngor-deng-garang-alu-alumni-video.webp" alt="John Ngor Deng Garang speaking at the African Leadership University campus" width="1120" height="630" loading="lazy" decoding="async">
-                        <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2.5v19L21.5 12z"/></svg></span>
-                    </a>
-                    <h3>How ALU alumni juggle leadership and entrepreneurship</h3>
-                    <p>African Leadership University. My day, my work and what ALU taught me about flexibility. 3 minutes.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
 
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio tex-grey">
