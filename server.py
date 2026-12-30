@@ -14,7 +14,8 @@ CSP = ("default-src 'self'; "
        "font-src 'self' https://fonts.gstatic.com; "
        "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; "
        "connect-src 'self' https://api.emailjs.com https://*.google-analytics.com "
-       "https://*.analytics.google.com https://*.googletagmanager.com;")
+       "https://*.analytics.google.com https://*.googletagmanager.com; "
+       "frame-src https://www.youtube-nocookie.com;")
 
 MIME = {
     '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
