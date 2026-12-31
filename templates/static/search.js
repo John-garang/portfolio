@@ -1,8 +1,8 @@
 ﻿// Search data - pages and their content
 const searchData = [
     { title: 'Home', url: '/', desc: 'Digital communications portfolio showcasing skills and expertise', keywords: 'john garang digital communications portfolio skills graphic design web development' },
-    { title: 'About', url: 'about', desc: 'John Ngor Deng Garang, communications professional', keywords: 'about biography south sudanese leader communicator designer storytelling' },
-    { title: 'Off Duty', url: 'off-duty', desc: 'A little bit more about me', keywords: 'off duty fun facts languages nickname pastime quote advice hobbies' },
+    { title: 'About', url: 'about', desc: 'Biography, work, interests and personal notes about John Ngor Deng Garang', keywords: 'about biography south sudanese leader communicator designer storytelling off duty fun facts languages nickname pastime quote advice hobbies travel photography reading music football hiking' },
+    
     { title: 'Work Portfolio', url: 'work-portfolio', desc: 'Collection of professional work and projects', keywords: 'work portfolio projects experience' },
     { title: 'My Shelf', url: 'my-shelf', desc: 'Published writings and articles', keywords: 'shelf writings articles publications medium' },
     { title: 'CV', url: 'cv', desc: 'Curriculum vitae and professional experience', keywords: 'cv resume curriculum vitae experience education' },

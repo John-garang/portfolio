@@ -22,12 +22,6 @@
         <image:image><image:loc>https://johngarang.com/static/Pictures/john-ngor-deng-garang-picture.webp</image:loc></image:image>
     </url>
     <url>
-        <loc>https://johngarang.com/off-duty</loc>
-        <lastmod>2026-12-31</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.3</priority>
-    </url>
-    <url>
         <loc>https://johngarang.com/work-portfolio</loc>
         <lastmod>2026-11-23</lastmod>
         <changefreq>monthly</changefreq>
