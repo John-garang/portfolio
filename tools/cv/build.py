@@ -19,7 +19,7 @@ def job(org, place, roles, bullets):
 MEDIA = [
  job('Sciences Po – Paris School of International Affairs (PSIA)', 'Paris, France',
   [('Executive Office Assistant', 'October 2026 – Present')], [
-  'Prepare briefing and concept notes for the Dean’s events, including with Kosovo Prime Minister Albin Kurti, ICRC President Mirjana Spoljaric Egger and US Congresswoman Pramila Jayapal.',
+  'Prepare the Dean’s briefing and concept notes for high-level events with guests such as prime ministers, and presidents and directors of international organisations.',
   'Plan and manage PSIA’s LinkedIn content, covering institutional events, research, alumni and school news.',
   'Run social content for Master’s admissions campaigns across eight programmes.',
   'Edit short videos and design carousels, including speaker clips, interviews and event highlights.']),
