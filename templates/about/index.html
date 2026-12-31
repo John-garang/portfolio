@@ -321,9 +321,47 @@
         .about h1 { font-size: clamp(3rem, 8vw, 7.4rem) !important; margin: 0 0 .9rem !important; text-align: left !important; }
         .about h1 .blue { white-space: nowrap; }
         .about .about-role { font-family: var(--sans); font-weight: 800; font-size: clamp(1.2rem, 2.2vw, 1.9rem); letter-spacing: -.02em; line-height: 1.2; color: #fff; margin: 0; text-align: left; }
-        .ab-off { padding: 56px 0 !important; text-align: center; }
-        .ab-off-link { display: inline-flex; align-items: center; gap: .6rem; min-height: 48px; padding: .8rem 1.6rem; border: 2px solid var(--ink); border-radius: 999px; color: var(--ink) !important; font-weight: 700; text-decoration: none; }
-        .ab-off-link:hover, .ab-off-link:focus-visible { background: var(--ink); color: #fff !important; }
+        .ab-off-duty {
+            background: #e9ecef !important;
+            border-top: 1px solid #d9dde1;
+            padding: 88px 0 100px !important;
+            color: #20252a;
+        }
+        .ab-off-duty-head {
+            max-width: 720px;
+            margin: 0 auto 2.8rem;
+            text-align: center;
+        }
+        .ab-off-duty-kicker {
+            margin: 0 0 .8rem;
+            color: #65707a;
+            font: 800 .75rem/1.2 var(--sans);
+            letter-spacing: .14em;
+            text-transform: uppercase;
+        }
+        .ab-off-duty-title {
+            margin: 0 0 .9rem;
+            color: var(--ink);
+            font: 700 clamp(2.2rem, 5vw, 4rem)/1 var(--display);
+            letter-spacing: -.025em;
+            text-transform: uppercase;
+        }
+        .ab-off-duty-title span { color: var(--blue); }
+        .ab-off-duty-head > p:last-child {
+            max-width: 620px;
+            margin: 0 auto;
+            color: #59636c;
+            font-size: 1.02rem;
+            line-height: 1.65;
+        }
+        .ab-off-duty .notes-wall { columns: 3 280px; column-gap: 1.4rem; }
+        .ab-off-duty .note { break-inside: avoid; }
+        @media (max-width: 768px) {
+            .ab-off-duty { padding: 64px 0 72px !important; }
+            .ab-off-duty-head { margin-bottom: 2rem; text-align: left; }
+            .ab-off-duty-head > p:last-child { margin-left: 0; }
+            .ab-off-duty .notes-wall { columns: 1; }
+        }
         @media (max-width: 768px) { .about h1 { font-size: clamp(2.9rem, 14vw, 4.4rem) !important; } .about { padding: 90px 15px 48px !important; min-height: calc(100vh - 60px) !important; min-height: calc(100svh - 60px) !important; background-position: 22% center !important; } }
         /* Interviews: click to play */
         .film-player { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 7px; overflow: hidden; background: #06405a; box-shadow: 0 40px 80px -36px rgba(0,0,0,.9); }
@@ -601,10 +639,79 @@
         </div>
     </section>
 
-    <!-- Off duty -->
-    <section class="ab-off tex-grey">
+    <!-- Personal notes / Off duty -->
+    <section class="ab-more tex-grey ab-off-duty" id="off-duty" aria-labelledby="off-duty-title">
         <div class="container">
-            <a class="ab-off-link" href="/off-duty">Off duty: a little bit more about me <span aria-hidden="true">&rarr;</span></a>
+            <div class="ab-off-duty-head">
+                <p class="ab-off-duty-kicker">Away from work and study</p>
+                <h2 class="ab-off-duty-title" id="off-duty-title">A little more <span>about me</span></h2>
+                <p>There is more to me than work and study. Here are a few things I enjoy, believe in and never get tired of talking about.</p>
+            </div>
+            <div class="notes-wall">
+                <article class="note n3 note-lang">
+                    <span class="note-icon"><i class="fas fa-language" aria-hidden="true"></i></span>
+                    <h4>Languages...</h4>
+                    <ul class="lang-list">
+                        <li><b>English</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><em>Fluent</em></li>
+                        <li><b>Kiswahili</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><em>Fluent</em></li>
+                        <li><b>Arabic</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><em>Fluent</em></li>
+                        <li><b>Dinka</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><em>Fluent</em></li>
+                        <li><b>French</b><span class="lv" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span><em>Beginner</em></li>
+                    </ul>
+                </article>
+                <article class="note n0">
+                    <span class="note-icon"><i class="fas fa-ghost" aria-hidden="true"></i></span>
+                    <h4>Nickname...</h4>
+                    <p>Most people call me Ghost. The nickname dates back to high school. It came from my habit of disappearing whenever trouble was near.</p>
+                </article>
+                <article class="note n1">
+                    <span class="note-icon"><i class="fas fa-camera" aria-hidden="true"></i></span>
+                    <h4>Favourite pastimes...</h4>
+                    <p>I enjoy travelling, reading, wildlife photography, music, football, hiking, trying new restaurants and playing board games.</p>
+                </article>
+                <article class="note n2">
+                    <span class="note-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                    <h4>My learning journey...</h4>
+                    <p>I graduated from the African Leadership University in 2026 with First Class Honours in Entrepreneurial Leadership. I’m now pursuing a master’s at Sciences Po as a Mastercard Foundation Scholar.</p>
+                </article>
+                <article class="note n3">
+                    <span class="note-icon"><i class="fas fa-paw" aria-hidden="true"></i></span>
+                    <h4>Favourite animal...</h4>
+                    <p>Lions have always fascinated me. To me, they represent majesty, strength, courage, justice and military might. They are often called the king of beasts.</p>
+                </article>
+                <article class="note n0">
+                    <span class="note-icon"><i class="fas fa-plane-departure" aria-hidden="true"></i></span>
+                    <h4>Somewhere I’d love to visit...</h4>
+                    <p>La Popa Monastery in Cartagena, Colombia.</p>
+                </article>
+                <article class="note n1">
+                    <span class="note-icon"><i class="fas fa-glass-cheers" aria-hidden="true"></i></span>
+                    <h4>Best college memory...</h4>
+                    <p>It wasn’t a lecture, a grade or a campus event. It was a house party. I’ll carry those memories with me always.</p>
+                </article>
+                <article class="note n2">
+                    <span class="note-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+                    <h4>Best advice...</h4>
+                    <p>Don’t carry guilt from the past or baggage that holds you back. It’s a new day and a new fight. Fight hard, but fight clean. Trust your instincts. Nobody knows your heart better than you do. And never let anyone cast a shadow on your sunshine.</p>
+                </article>
+                <article class="note n3">
+                    <span class="note-icon"><i class="fas fa-comments" aria-hidden="true"></i></span>
+                    <h4>Conversation starters...</h4>
+                    <ul>
+                        <li>TV shows and films, including The Vampire Diaries, The Originals, Lucifer and Fast &amp; Furious.</li>
+                        <li>Beers and country songs</li>
+                        <li>Travel</li>
+                        <li>Culture and community</li>
+                        <li>Hiking</li>
+                        <li>Design</li>
+                    </ul>
+                </article>
+                <article class="note n0">
+                    <span class="note-icon"><i class="fas fa-quote-right" aria-hidden="true"></i></span>
+                    <h4>Favourite quote...</h4>
+                    <p>“Every human being is a puzzle of need. Learn to be the missing piece and they will give you anything.” — <em>Red Sparrow</em></p>
+                </article>
+            </div>
         </div>
     </section>
 
