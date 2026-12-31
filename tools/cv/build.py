@@ -18,7 +18,7 @@ def job(org, place, roles, bullets):
 MEDIA = [
  job('Sciences Po – Paris School of International Affairs (PSIA)', 'Paris, France',
   [('Executive Office Assistant', 'October 2026 – Present')], [
-  'Prepare briefing and concept notes for the Dean’s meetings and high-profile events, including engagements with Kosovo Prime Minister Albin Kurti, ICRC President Mirjana Spoljaric Egger and US Congresswoman Pramila Jayapal.',
+  'Prepare briefing and concept notes for the Dean’s events, including with Kosovo Prime Minister Albin Kurti, ICRC President Mirjana Spoljaric Egger and US Congresswoman Pramila Jayapal.',
   'Plan and manage PSIA’s LinkedIn content, covering institutional events, research, alumni and school news.',
   'Run social content for Master’s admissions campaigns across eight programmes.',
   'Edit short videos for PSIA’s digital channels, including speaker clips, event highlights and campaign teasers.',
@@ -26,14 +26,14 @@ MEDIA = [
  job('UrbanGeekz', 'Atlanta, USA (Remote)',
   [('Social Media Manager (Intern)', 'September 2026 – Present')], [
   'Produce AI-assisted short-form videos that turn people, businesses and news into visual stories.',
-  'Help publish 30+ newsroom stories across Instagram, Facebook, X, Pinterest and TikTok, using Later and Meta Business Suite.',
+  'Help publish 30+ newsroom stories across Instagram, Facebook, X, Pinterest and TikTok.',
   'Develop recurring content for the UrbanGeekz 50 series, including honoree features and collaborative posts.',
   'Create quote cards and sponsor graphics, and help shape the team’s AI video workflow.']),
  job('Education Bridge', 'Kampala, Uganda & South Sudan (Remote/Hybrid)',
   [('Communications Lead (Promoted from Student Researcher)', 'May 2025 – September 2026')], [
   'Led social media and email communications: 947 new LinkedIn followers in eight months, and email campaigns averaging a 63% open rate and a 6.25% click rate.',
   'Developed the first brand handbook and the 2026 brand and messaging guidelines.',
-  'Supported the new website launch by preparing and uploading content, testing pages on mobile and coordinating redirects and domain access.',
+  'Supported the new website launch: content, mobile testing, redirects and domain access.',
   'Produced scripts and story videos, including a founder profile, and organised a library of 750+ photos.',
   'Researched and profiled 46 prospective funders, and supported the newsletter and Giving Tuesday campaign.']),
  job('Africa Inventor Alliance (AIA)', 'Kigali, Rwanda',
@@ -44,7 +44,7 @@ MEDIA = [
   'Rebranded eight training decks for sister organisation AIIPITT, covering innovation and intellectual property.']),
  job('Africa Careers Network × Jetstream Global', 'Remote',
   [('GTM Strategy Consultant, 2026 Unity Challenge', 'January 2026 – March 2026')], [
-  'Led marketing and communications in a five-person team, helping make a technical AI trade-finance product easier to understand and pitch.',
+  'Led marketing and communications in a five-person team, making a technical AI product easier to pitch.',
   'Developed go-to-market recommendations for banks and small businesses. One of five finalist teams.']),
  job('Nalafem Collective', 'Remote',
   [('Graphic Designer', 'May 2025 – September 2025')], [
@@ -111,6 +111,8 @@ def page(o):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><title>John Ngor Deng Garang – CV</title><style>{CSS % o}</style></head><body>
 <header><h1>John Ngor Deng Garang</h1>
 <p>Paris, France | <a href="mailto:johnngordeng.garang@sciencespo.fr">johnngordeng.garang@sciencespo.fr</a> | <a href="https://johngarang.com">johngarang.com</a> | <a href="https://www.linkedin.com/in/j-garang">linkedin.com/in/j-garang</a></p></header>
+<section><h2>SUMMARY</h2>
+<p>Communications professional with 4+ years’ experience in nonprofits, startups, media and education across Africa, Europe and the US. My work brings together social media, campaign planning, brand and report design, video production and website content. Mastercard Foundation Scholar and CNN Academy Fellow.</p></section>
 <section><h2>EDUCATION</h2>
 <div class="r"><b>Sciences Po</b><span>Paris, France</span></div>
 <div class="r"><i>Master’s in Communications, Media and Creative Industries</i><span>August 2026 – June 2028</span></div>
@@ -120,7 +122,7 @@ def page(o):
 <section><h2>TEACHING AND LEADERSHIP EXPERIENCE</h2>{''.join(TEACH)}</section>
 <section><h2>FELLOWSHIPS, SKILLS AND LANGUAGES</h2>
 <p><b>Fellowships:</b> Mastercard Foundation Scholar (both universities); CNN Academy Fellow, 2025; Take Action Lab, 2024; YALI East Africa, 2024; UNLEASH Global Innovation Lab, 2023.</p>
-<p><b>Skills:</b> Social media strategy, copywriting, briefing notes, graphic design, video editing, brand guidelines, email campaigns; Canva, CapCut, Meta Business Suite, Mailchimp, WordPress, Google Analytics.</p>
+<p><b>Skills:</b> Social media strategy, copywriting, briefing notes, graphic design, video editing, brand guidelines, email campaigns; Canva, CapCut, Later, Meta Business Suite, Mailchimp, WordPress, Google Analytics.</p>
 <p><b>Languages:</b> Dinka (native), English and Kiswahili (fluent), Arabic (basic), French (beginner).</p></section>
 </body></html>'''
 
