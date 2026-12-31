@@ -11,6 +11,7 @@ PDF = OUT / 'John-Ngor-Deng-Garang-CV.pdf'
 e = html.escape
 
 def job(org, place, roles, bullets):
+    assert len(bullets) <= 4, org  # at most four points per role
     r = ''.join(f'<div class="r"><i>{e(t)}</i><span>{e(d)}</span></div>' for t, d in roles)
     b = ''.join(f'<li>{e(x)}</li>' for x in bullets)
     return f'<div class="job"><div class="keep"><h3 class="r"><b>{e(org)}</b><span>{e(place)}</span></h3>{r}</div><ul>{b}</ul></div>'
@@ -18,11 +19,10 @@ def job(org, place, roles, bullets):
 MEDIA = [
  job('Sciences Po – Paris School of International Affairs (PSIA)', 'Paris, France',
   [('Executive Office Assistant', 'October 2026 – Present')], [
-  'Prepare briefing and concept notes for the Dean’s events, including with Kosovo Prime Minister Albin Kurti, ICRC President Mirjana Spoljaric Egger and US Congresswoman Pramila Jayapal.',
+  'Prepare the Dean’s briefing and concept notes for high-level events with prime ministers, current and former heads of state, and presidents and directors of international organisations.',
   'Plan and manage PSIA’s LinkedIn content, covering institutional events, research, alumni and school news.',
   'Run social content for Master’s admissions campaigns across eight programmes.',
-  'Edit short videos for PSIA’s digital channels, including speaker clips, event highlights and campaign teasers.',
-  'Design carousels and visual assets, including interviews, event coverage and programme campaigns.']),
+  'Edit short videos and design carousels, including speaker clips, interviews and event highlights.']),
  job('UrbanGeekz', 'Atlanta, USA (Remote)',
   [('Social Media Manager (Intern)', 'September 2026 – Present')], [
   'Produce AI-assisted short-form videos that turn people, businesses and news into visual stories.',
@@ -31,11 +31,10 @@ MEDIA = [
   'Create quote cards and sponsor graphics, and help shape the team’s AI video workflow.']),
  job('Education Bridge', 'Kampala, Uganda & South Sudan (Remote/Hybrid)',
   [('Communications Lead (Promoted from Student Researcher)', 'May 2025 – September 2026')], [
-  'Led social media and email communications: 947 new LinkedIn followers in eight months, and email campaigns averaging a 63% open rate and a 6.25% click rate.',
+  'Led social media and Mailchimp email campaigns: 947 new LinkedIn followers in eight months, a 63% average open rate and a 6.25% click rate.',
   'Developed the first brand handbook and the 2026 brand and messaging guidelines.',
-  'Supported the new website launch: content, mobile testing, redirects and domain access.',
-  'Produced scripts and story videos, including a founder profile, and organised a library of 750+ photos.',
-  'Researched and profiled 46 prospective funders, and supported the newsletter and Giving Tuesday campaign.']),
+  'Supported the new WordPress website launch: content, mobile testing, redirects and an 11-page SEO audit.',
+  'Produced scripts and story videos, organised 750+ photos and profiled 46 prospective funders.']),
  job('Africa Inventor Alliance (AIA)', 'Kigali, Rwanda',
   [('Social Media Manager (Promoted from Social Media Intern)', 'October 2024 – July 2026')], [
   'Planned and managed content across LinkedIn, Instagram and X, from planning and design to publishing.',
@@ -66,7 +65,7 @@ MEDIA = [
   [('Social Media Manager & Executive Assistant (Promoted from Intern)', 'September 2023 – July 2024')], [
   'Managed the company’s social media channels, and grew its online community by 68%.',
   'Designed 100+ graphics for product marketing and malaria-prevention campaigns.',
-  'Developed the social media strategy and a digital marketing strategy for the US market, and produced the company newsletter.',
+  'Developed social media and US digital marketing strategies, and prepared newsletters in HubSpot.',
   'Researched 20+ grant opportunities and supported the pitch deck and funding proposals.']),
 ]
 TEACH = [
@@ -105,6 +104,7 @@ h2{font-size:11.5pt;line-height:1.15;margin:%(h)spt 0 3pt;padding-bottom:1pt;bor
 ul{margin:0;padding-left:15pt}
 li{padding-left:1pt;break-inside:avoid}
 p{margin:0}
+.kv p{margin-bottom:2pt}
 a{color:#000;text-decoration:none}
 '''
 def page(o):
@@ -112,7 +112,7 @@ def page(o):
 <header><h1>John Ngor Deng Garang</h1>
 <p>Paris, France | <a href="mailto:johnngordeng.garang@sciencespo.fr">johnngordeng.garang@sciencespo.fr</a> | <a href="https://johngarang.com">johngarang.com</a> | <a href="https://www.linkedin.com/in/j-garang">linkedin.com/in/j-garang</a></p></header>
 <section><h2>SUMMARY</h2>
-<p>Communications professional with 4+ years’ experience in nonprofits, startups, media and education across Africa, Europe and the US. My work brings together social media, campaign planning, brand and report design, video production and website content. Mastercard Foundation Scholar and CNN Academy Fellow.</p></section>
+<p>Communications professional and multimedia storyteller with experience across education, social impact, creative industries, and technology ecosystems in Africa and Europe. Skilled in strategic communications, digital content, stakeholder engagement, brand storytelling, and event support. Combines creative execution with data-informed planning, including measurable growth in online visibility, engagement, and professional audiences.</p></section>
 <section><h2>EDUCATION</h2>
 <div class="r"><b>Sciences Po</b><span>Paris, France</span></div>
 <div class="r"><i>Master’s in Communications, Media and Creative Industries</i><span>August 2026 – June 2028</span></div>
@@ -120,10 +120,16 @@ def page(o):
 <div class="r"><i>BSc in Entrepreneurial Leadership, First Class Honours</i><span>May 2023 – July 2026</span></div></section>
 <section><h2>MEDIA AND COMMUNICATIONS EXPERIENCE</h2>{''.join(MEDIA)}</section>
 <section><h2>TEACHING AND LEADERSHIP EXPERIENCE</h2>{''.join(TEACH)}</section>
-<section><h2>FELLOWSHIPS, SKILLS AND LANGUAGES</h2>
+<section class="kv"><h2>SKILLS AND TOOLS</h2>
+<p><b>Communications:</b> Strategic communications, content strategy, copywriting, brand storytelling, briefing notes, stakeholder engagement, event support, proposal writing.</p>
+<p><b>Email and CRM:</b> Mailchimp (campaigns, newsletters, reporting); HubSpot (contact lists, newsletters, marketing emails).</p>
+<p><b>Websites and SEO:</b> WordPress, Squarespace, content uploads, page testing, redirects, SEO audits, Google Analytics, Google Search Console.</p>
+<p><b>Social media:</b> Meta Business Suite, Later; LinkedIn, Instagram, Facebook, X, TikTok and Pinterest.</p>
+<p><b>Design and video:</b> Canva, CapCut, Kling AI, ElevenLabs; brand guidelines, reports, filming and photography.</p>
+<p><b>Project and office tools:</b> Asana, Google Workspace, Microsoft Office.</p></section>
+<section class="kv"><h2>FELLOWSHIPS AND LANGUAGES</h2>
 <p><b>Fellowships:</b> Mastercard Foundation Scholar (both universities); CNN Academy Fellow, 2025; Take Action Lab, 2024; YALI East Africa, 2024; UNLEASH Global Innovation Lab, 2023.</p>
-<p><b>Skills:</b> Social media strategy, copywriting, briefing notes, graphic design, video editing, brand guidelines, email campaigns; Canva, CapCut, Later, Meta Business Suite, Mailchimp, WordPress, Google Analytics.</p>
-<p><b>Languages:</b> Dinka (native), English and Kiswahili (fluent), Arabic (basic), French (beginner).</p></section>
+<p><b>Languages:</b> Dinka (native), English and Kiswahili (fluent), Arabic (conversational), French (beginner).</p></section>
 </body></html>'''
 
 if __name__ == '__main__':
