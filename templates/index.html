@@ -57,6 +57,7 @@
       "url": "https://johngarang.com",
       "image": "https://johngarang.com/static/Pictures/john-ngor-deng-garang-profile-picture.webp",
       "jobTitle": "Communications Professional",
+      "hasOccupation": { "@type": "Occupation", "name": "Communications Professional" },
       "worksFor": [
         {
           "@type": "EducationalOrganization",
@@ -92,10 +93,20 @@
           ]
         },
         {
-          "@type": "EducationalOrganization",
+          "@type": "CollegeOrUniversity",
+          "@id": "https://www.wikidata.org/entity/Q859363",
           "name": "Sciences Po",
-          "department": "School of Management and Impact",
-          "sameAs": "https://www.sciencespo.fr"
+          "alternateName": "Paris Institute of Political Studies",
+          "url": "https://www.sciencespo.fr",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Paris",
+            "addressCountry": "FR"
+          },
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q859363",
+            "https://en.wikipedia.org/wiki/Sciences_Po"
+          ]
         }
       ],
       "hasCredential": [
@@ -118,74 +129,8 @@
         }
       ],
       "affiliation": [
-        {
-          "@type": "Organization",
-          "name": "Africa Careers Network"
-        },
-        {
-          "@type": "Organization",
-          "name": "Jetstream Global"
-        },
-        {
-          "@type": "Organization",
-          "name": "Silicon High School"
-        },
-        {
-          "@type": "Organization",
-          "name": "ALU Global Learning Experiences"
-        },
-        {
-          "@type": "Organization",
-          "name": "African Leadership Academy"
-        },
-        {
-          "@type": "EducationalOrganization",
-          "name": "Sciences Po — Paris School of International Affairs"
-        },
-        {
-          "@type": "Organization",
-          "name": "UrbanGeekz"
-        },
-        {
-          "@type": "Organization",
-          "name": "Education Bridge"
-        },
-        {
-          "@type": "Organization",
-          "name": "Ashinaga Foundation"
-        },
-        {
-          "@type": "Organization",
-          "name": "African Leadership University"
-        },
-        {
-          "@type": "Organization",
-          "name": "Creative Connect"
-        },
-        {
-          "@type": "Organization",
-          "name": "Surplus People Project"
-        },
-        {
-          "@type": "Organization",
-          "name": "Nala Feminist Collective"
-        },
-        {
-          "@type": "Organization",
-          "name": "CNN Academy"
-        },
-        {
-          "@type": "Organization",
-          "name": "UNLEASH Global Innovation Lab"
-        },
-        {
-          "@type": "Organization",
-          "name": "Young African Leaders Initiative"
-        },
-        {
-          "@type": "Organization",
-          "name": "Take Action Lab - Tilting Futures"
-        }
+        { "@type": "Organization", "name": "Silicon High School" },
+        { "@type": "Organization", "name": "Mastercard Foundation Scholars Program", "url": "https://mastercardfdn.org" }
       ],
       "knowsAbout": [
         "Media and Communications",
@@ -204,7 +149,7 @@
         "https://www.youtube.com/@j.garang",
         "https://orcid.org/0009-0008-5017-7812",
         "https://allpoetry.com/John_Ngor_Deng_Garang",
-        "https://johngarang.com/cv",
+        "https://johngarang.cv",
         "https://x.com/John_Ngor_Deng",
         "https://medium.com/@j.garang",
         "https://www.facebook.com/ngor.johngarang",
@@ -254,7 +199,7 @@
         "@type": "WebSite",
         "name": "John Ngor Deng Garang Portfolio",
         "url": "https://johngarang.com",
-        "author": {"@type": "Person", "name": "John Ngor Deng Garang"},
+        "author": {"@type": "Person", "@id": "https://johngarang.com/#person", "name": "John Ngor Deng Garang"},
         "potentialAction": {
             "@type": "SearchAction",
             "target": "https://johngarang.com/search-results?q={search_term_string}",
