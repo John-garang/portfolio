@@ -333,11 +333,11 @@
             if (!gallery) return;
 
             gallery.querySelectorAll('.design-gallery-slide img').forEach(function(img) {
-                if (!img.src && img.dataset.src) img.src = img.dataset.src;
+                if (!img.getAttribute('src') && img.dataset.src) img.src = img.dataset.src;
             });
 
             lbImages = Array.from(gallery.querySelectorAll('.design-gallery-slide img')).map(function(img) {
-                return { src: img.src, alt: img.alt };
+                return { src: img.currentSrc || img.getAttribute('src') || img.dataset.src, alt: img.alt };
             });
 
             lbIndex = startIdx;
