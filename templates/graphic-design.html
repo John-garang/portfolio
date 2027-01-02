@@ -38,250 +38,28 @@
     <link rel="stylesheet" href="static/mobile-fixes.css">
     <link rel="stylesheet" href="/static/fontawesome.css?v=1.2.1" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/static/fontawesome.css?v=1.2.1"></noscript>
     <style>
-        /* ── Design Gallery Section ── */
-        .design-gallery-section {
-            padding: 80px 0;
-            background: #f8f9fa;
-        }
-        .design-stack {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 2rem;
-            padding: 1rem 0;
-        }
-
-        /* ── Design Block ── */
-        .design-block {
-            background: white;
-            border-radius: 0;
-            overflow: hidden;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
-            border: 1px solid rgba(0,0,0,0.08);
-            transition: box-shadow 0.3s ease;
-        }
-
-        .design-block-inner {
-            padding: 0;
-        }
-
-        /* ── Gallery Cover ── */
-        .design-gallery-cover {
-            position: relative;
-            aspect-ratio: 4 / 3;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #e7e7e7;
-            cursor: pointer;
-            border-radius: 0;
-            overflow: hidden;
-        }
-        .design-gallery-cover img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            display: block;
-        }
-        .design-cover-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,0.48);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 0.4rem;
-            transition: background 0.25s;
-        }
-
-        .design-cover-overlay .overlay-label {
-            position: absolute;
-            top: 12px;
-            left: 14px;
-            color: #16b2dc;
-            font-size: 0.65rem;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            font-family: 'Inter', sans-serif;
-        }
-        .design-cover-overlay .overlay-caption {
-            position: absolute;
-            bottom: 12px;
-            left: 14px;
-            color: rgba(255,255,255,0.7);
-            font-size: 0.72rem;
-            font-style: italic;
-            font-family: 'Inter', sans-serif;
-        }
-        .design-cover-overlay i {
-            color: #fff;
-            font-size: 1.6rem;
-            opacity: 0.9;
-        }
-        .design-cover-overlay .view-gallery-text {
-            color: #fff;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            font-family: 'Inter', sans-serif;
-        }
-        .design-cover-overlay .photo-count {
-            color: rgba(255,255,255,0.65);
-            font-size: 0.75rem;
-            font-family: 'Inter', sans-serif;
-        }
-
-        /* ── Hidden Gallery for Lightbox ── */
-        .design-program-gallery {
-            display: none;
-        }
-        .design-gallery-track {
-            display: flex;
-            transition: transform 0.4s ease;
-            align-items: center;
-            will-change: transform;
-            width: 100%;
-        }
-        .design-gallery-slide {
-            min-width: 100%;
-            flex-shrink: 0;
-            width: 100%;
-        }
-        .design-gallery-slide img {
-            width: 100%;
-            height: auto;
-            display: block;
-            border-radius: 0;
-            background: transparent;
-            flex-shrink: 0;
-        }
-
-        /* ── Gallery Title ── */
-        .design-gallery-title {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: #16b2dc;
-            margin: 0 0 0.6rem;
-        }
-
-        /* ── Gallery Caption ── */
-        .design-gallery-caption {
-            font-size: 0.8rem;
-            color: #888;
-            text-align: center;
-            margin-top: 0.6rem;
-            font-style: italic;
-        }
-
-        /* ── Lightbox ── */
-        .lightbox-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.93);
-            z-index: 9999;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-        }
-        .lightbox-overlay.open {
-            display: flex;
-        }
-        .lightbox-img-wrap {
-            position: relative;
-            max-width: 92vw;
-            max-height: 85vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .lightbox-img-wrap img {
-            max-width: 92vw;
-            max-height: 85vh;
-            object-fit: contain;
-            display: block;
-            border-radius: 0;
-            user-select: none;
-        }
-        .lightbox-close {
-            position: fixed;
-            top: 16px;
-            right: 20px;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 1.8rem;
-            cursor: pointer;
-            z-index: 10000;
-            line-height: 1;
-            opacity: 0.8;
-            transition: opacity 0.2s;
-        }
-        .lightbox-close:hover {
-            opacity: 1;
-        }
-        .lightbox-btn {
-            position: fixed;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(255,255,255,0.12);
-            border: none;
-            color: #fff;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
-            cursor: pointer;
-            font-size: 1rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.2s;
-            z-index: 10000;
-        }
-        .lightbox-btn:hover {
-            background: rgba(22,178,220,0.75);
-        }
-        .lightbox-btn.lb-prev {
-            left: 12px;
-        }
-        .lightbox-btn.lb-next {
-            right: 12px;
-        }
-        .lightbox-counter {
-            color: rgba(255,255,255,0.55);
-            font-size: 0.8rem;
-            margin-top: 0.75rem;
-            font-family: 'Inter', sans-serif;
-            letter-spacing: 0.05em;
-        }
-
-        @media (max-width: 900px) {
-            .design-stack {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-        @media (max-width: 600px) {
-            .design-stack {
-                grid-template-columns: 1fr;
-            }
-        }
-        @media (max-width: 768px) {
-            .design-block-inner {
-                padding: 0 !important;
-            }
-            .lightbox-btn.lb-prev {
-                left: 4px;
-            }
-            .lightbox-btn.lb-next {
-                right: 4px;
-            }
-        }
-    </style>
+.design-gallery-section{padding:3rem 0 5rem;background:#f7f7f5;color:#202124}
+.design-stack{display:block;padding:0}
+.design-block{background:transparent;border:0;border-bottom:1px solid #dededb;box-shadow:none;border-radius:0;padding:2.4rem 0 3rem;margin:0}
+.design-block:last-child{border-bottom:0}
+.design-block-inner{padding:0!important}
+.design-gallery-cover{display:none!important}
+.design-program-gallery{display:none!important}
+.design-collection-head{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:1.35rem}
+.design-collection-head h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:0 0 .4rem;letter-spacing:-.025em;color:#202124}
+.design-collection-head p{margin:0;color:#666;line-height:1.5}
+.design-collection-count{font-size:.86rem;color:#666;white-space:nowrap}
+.design-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.design-preview-button{padding:0;border:0;background:#e6e5e1;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;cursor:pointer;position:relative}
+.design-preview-button img{width:100%;height:100%;display:block;object-fit:contain;background:#e6e5e1;transition:transform .35s ease}
+.design-preview-button:hover img{transform:scale(1.025)}
+.design-preview-button:focus-visible,.design-view-more:focus-visible{outline:3px solid #16a9c5;outline-offset:3px}
+.design-preview-button span{position:absolute;left:.8rem;bottom:.8rem;padding:.35rem .55rem;background:rgba(0,0,0,.62);color:#fff;font-size:.8rem}
+.design-view-more{margin-top:1.2rem;border:1px solid #242424;background:transparent;color:#242424;padding:.8rem 1.1rem;font:inherit;font-weight:600;cursor:pointer;transition:background .2s,color .2s}
+.design-view-more:hover{background:#242424;color:#fff}
+@media(max-width:700px){.design-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.design-collection-head{align-items:flex-start;flex-direction:column;gap:.45rem}.design-collection-count{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.design-preview-button img{transition:none}}
+</style>
     <link rel="stylesheet" href="/static/theme.css?v=7.4.0">
 </head>
 <body>
@@ -297,7 +75,7 @@
         <div class="container">
             <div class="hx-copy">
                 <h1>Graphic Design <span class="blue">Portfolio</span></h1>
-                <p class="hx-sub">Social posts, campaign graphics, posters and brand work. Browse them by image format.</p>
+                <p class="hx-sub">Social posts, campaign graphics, posters and brand work. Browse a few from each format, then open a collection to see the rest.</p>
                 <div class="sticker-stack" style="align-items:flex-start;margin:1.6rem 0 2rem" aria-hidden="true">
                     <span class="sticker">Grouped by size</span>
                     <span class="sticker blue r2">Square · portrait · tall · landscape</span>
@@ -314,7 +92,7 @@
                         <div class="section-header" style="text-align:center;margin-bottom:2.5rem;">
                 <span class="section-tag">Browse by format</span>
                 <h2 class="section-title">Designs grouped by <span class="blue">size</span></h2>
-                <p class="section-subtitle">Square, portrait, tall and landscape work. The original image dimensions determine each group.</p>
+                <p class="section-subtitle">Square, portrait, tall and landscape designs, grouped by their original dimensions.</p>
             </div>
             <div class="design-stack">
                 <article class="design-block" id="format-square">
@@ -447,6 +225,69 @@
             </div>
         </div>
     </section>
+
+    <script>
+    // Build the format galleries as preview collections, matching the Photography page.
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.design-block').forEach(function(block) {
+        const gallery = block.querySelector('.design-program-gallery');
+        const cover = block.querySelector('.design-gallery-cover');
+        if (!gallery) return;
+        const images = Array.from(gallery.querySelectorAll('.design-gallery-slide img'));
+        const id = block.id;
+        const labels = {
+          'format-square': ['Square designs', 'Social posts, campaign graphics and square-format artwork.'],
+          'format-portrait': ['Portrait designs', 'Portrait posts, announcements and campaign graphics.'],
+          'format-tall': ['Tall designs', 'Story-format graphics and vertical designs.'],
+          'format-landscape': ['Landscape designs', 'Wide graphics, presentations and landscape artwork.']
+        };
+        const info = labels[id] || ['Designs', 'A selection of graphic design work.'];
+        const head = document.createElement('div');
+        head.className = 'design-collection-head';
+        const copy = document.createElement('div');
+        const title = document.createElement('h2');
+        title.textContent = info[0];
+        const description = document.createElement('p');
+        description.textContent = info[1];
+        copy.append(title, description);
+        const count = document.createElement('span');
+        count.className = 'design-collection-count';
+        count.textContent = images.length + (images.length === 1 ? ' design' : ' designs');
+        head.append(copy, count);
+        const grid = document.createElement('div');
+        grid.className = 'design-preview-grid';
+        const more = document.createElement('button');
+        more.className = 'design-view-more';
+        more.type = 'button';
+        let expanded = false;
+        function draw() {
+          grid.innerHTML = '';
+          images.slice(0, expanded ? images.length : 3).forEach(function(image, index) {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'design-preview-button';
+            button.setAttribute('aria-label', 'Open design ' + (index + 1) + ' of ' + images.length);
+            const img = document.createElement('img');
+            img.src = image.dataset.src || image.src;
+            img.alt = image.alt || info[0];
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            const label = document.createElement('span');
+            label.textContent = 'Design ' + (index + 1);
+            button.append(img, label);
+            button.addEventListener('click', function() { openDesignLightbox(id, index); });
+            grid.append(button);
+          });
+          more.textContent = expanded ? 'Show fewer −' : 'View all ' + images.length + ' designs +';
+        }
+        more.addEventListener('click', function() { expanded = !expanded; draw(); });
+        const inner = block.querySelector('.design-block-inner');
+        inner.innerHTML = '';
+        inner.append(head, grid, more, gallery);
+        draw();
+      });
+    });
+    </script>
 
     <!-- Footer Placeholder -->
     <div id="footer-placeholder"></div>
