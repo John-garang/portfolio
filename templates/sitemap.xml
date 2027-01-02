@@ -227,4 +227,11 @@
         <changefreq>yearly</changefreq>
         <priority>0.7</priority>
     </url>
+    <url>
+        <loc>https://johngarang.com/photography</loc>
+        <lastmod>2027-01-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image><image:loc>https://johngarang.com/static/Pictures/john-ngor-deng-garang-travels.webp</image:loc></image:image>
+    </url>
 </urlset>

@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                 <a href="/cv" aria-label="CV of John Ngor Deng Garang — Communications Professional">CV</a>
                                 <a href="/graphic-design" aria-label="Graphic Design portfolio by John Ngor Deng Garang">Graphic Design</a>
                                 <a href="/web-design" aria-label="Web Design & Development portfolio by John Ngor Deng Garang">Web Design</a>
+                                <a href="/photography" aria-label="Photography by John Ngor Deng Garang">Photography</a>
                             </div>
                         </li>
                         <li><a href="/experience-overview" class="nav-link">Experience</a></li>
