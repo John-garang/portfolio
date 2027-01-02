@@ -43,6 +43,62 @@
     <link rel="stylesheet" href="/static/mobile-fixes.css">
     <link rel="stylesheet" href="/static/fontawesome.css?v=1.2.1" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="/static/fontawesome.css?v=1.2.1"></noscript>
     <link rel="stylesheet" href="/static/theme.css?v=7.4.0">
+
+    <style>
+        /* Work Portfolio: keep original artwork intact on phones and tablets. */
+        .work-portfolio-page .case-media {
+            height: auto !important;
+            min-height: 0;
+            padding: 0;
+            display: block;
+            overflow: hidden;
+            background: #17191c;
+        }
+        .work-portfolio-page .case-media::after {
+            z-index: 1;
+            pointer-events: none;
+        }
+        .work-portfolio-page .case-media > .case-photo {
+            position: relative;
+            z-index: 0;
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+        .work-portfolio-page .case-media > .case-org {
+            position: absolute;
+            z-index: 2;
+            top: 1rem;
+            left: 1rem;
+            right: 1rem;
+            line-height: 1.3;
+        }
+        .work-portfolio-page .case-media > .case-result {
+            position: absolute;
+            z-index: 2;
+            left: 1rem;
+            bottom: 1rem;
+            margin: 0 !important;
+        }
+        .work-portfolio-page .posts-section .category-image {
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            background: #e7e7e7;
+        }
+        .work-portfolio-page .posts-section .category-image img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain !important;
+            object-position: center;
+            filter: none !important;
+        }
+    </style>
 </head>
 <body class="work-portfolio-page">
     <!-- Loading Screen -->
